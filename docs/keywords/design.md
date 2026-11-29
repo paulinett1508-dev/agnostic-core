@@ -57,3 +57,9 @@ Skills tecnicas exigem anuncio + confirmacao antes de executar (protocolo em [ke
 - path: skills/design/pincel-generativo-p5brush.md
 - tipo: tecnica
 - descricao: Ilustracao e animacao com aparencia de midia natural (lapis, carvao, aquarela, hachura) via p5.brush: builds (p5 e standalone), 11 pinceis nativos, API, armadilhas e exemplo animado nas duas builds e em React
+
+[redesenho-anti-slop]
+- keywords: redesenhar tela, redesenho de tela, refazer a tela, refazer a landing, refazer a lp, redesign de tela existente, tela pronta com cara de ia, tirar cara de ia de tela pronta, unslop, anti slop redesenho, auditoria de sinais de ia, direcao em 5 linhas, nove passadas, teste de ausencia, tela nua, pagina so com texto, pagina sem imagem, sem icone e sem animacao, lp muito ruim, movimento com proposito, modo polimento, polir tela existente
+- path: skills/design/redesenho-anti-slop/SKILL.md
+- tipo: tecnica
+- descricao: Processo para redesenhar tela existente: auditoria de sinais, direcao em 5 linhas com aprovacao, 9 passadas ordenadas, verificacao e revisao; cobre tambem a pagina nua, movimento com proposito e verificacao em producao

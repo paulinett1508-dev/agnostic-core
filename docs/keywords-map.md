@@ -43,7 +43,7 @@ ativo em silencio, e o da categoria do assunto em pauta quando o assunto surgir.
 | Testes | [`docs/keywords/testes.md`](keywords/testes.md) | 4 | tecnica |
 | Frontend | [`docs/keywords/frontend.md`](keywords/frontend.md) | 16 | tecnica |
 | UX/UI | [`docs/keywords/ux-ui.md`](keywords/ux-ui.md) | 3 | tecnica |
-| Design | [`docs/keywords/design.md`](keywords/design.md) | 9 | tecnica |
+| Design | [`docs/keywords/design.md`](keywords/design.md) | 10 | tecnica |
 | Backend | [`docs/keywords/backend.md`](keywords/backend.md) | 7 | tecnica |
 | Banco de Dados | [`docs/keywords/banco-de-dados.md`](keywords/banco-de-dados.md) | 4 | tecnica |
 | DevOps | [`docs/keywords/devops.md`](keywords/devops.md) | 5 | tecnica |
@@ -56,4 +56,4 @@ ativo em silencio, e o da categoria do assunto em pauta quando o assunto surgir.
 | Plataformas | [`docs/keywords/plataformas.md`](keywords/plataformas.md) | 3 | tecnica |
 | Automacao | [`docs/keywords/automacao.md`](keywords/automacao.md) | 3 | tecnica |
 
-Total: 112 skills mapeadas em 19 categorias. Contagem = blocos de cada arquivo em `docs/keywords/`.
+Total: 113 skills mapeadas em 19 categorias. Contagem = blocos de cada arquivo em `docs/keywords/`.

@@ -69,6 +69,7 @@ Design
   skills/design/design-grounding/SKILL.md        Extrai o design system real do codigo pra DESIGN.md, ancora em referencia madura e so entao habilita critica verificavel
   skills/design/fontes-de-referencia-de-ui.md    Onde buscar componente, movimento, curadoria e acabamento antes de desenhar tela; referencia nao e ponto de partida
   skills/design/pincel-generativo-p5brush.md     Ilustracao/animacao com traco de midia natural via p5.brush: builds incompativeis, 11 pinceis nativos, API e armadilhas
+  skills/design/redesenho-anti-slop/SKILL.md     Processo para redesenhar tela existente: auditoria de sinais, direcao em 5 linhas com aprovacao, 9 passadas, verificacao; cobre pagina nua, movimento com proposito e producao
 
 Design System
   skills/design-system/SKILL.md             Planejamento colaborativo de design antes de execucao visual
@@ -285,10 +286,11 @@ COMPLIANCE
   skills/devops/pre-deploy-checklist.md    Checklist obrigatorio antes de cada deploy
   skills/security/politica-de-seguranca.md Politica de seguranca do projeto
 
-WORKFLOW (2)
+WORKFLOW (3)
 
   skills/workflow/fecharsessao.md   Encerramento robusto de sessao: git audit+push, fechar issues, handoff automatico, auditoria periodica de overengineering (3+ dias), memórias, zero limbo
   skills/workflow/abrirsessao.md    Retomada robusta de sessao com orcamento de contexto: hora real, git, fila prioritaria, backlog, handoff, briefing
+  skills/workflow/redesenhar-tela.md  /redesenhar-tela: redesenho de tela existente em etapas, com pausas obrigatorias de aprovacao (direcao, previas, aceite, publicacao)
 
 ---
 

@@ -97,6 +97,30 @@ humanizer
 
 ---
 
+REDESENHO DE TELAS COM CARA DE IA
+
+unslop
+  URL: https://github.com/heydamir/unslop
+  Autor: Damir Sokolovsky (@heydamir)
+  Descricao: Skill que audita uma tela com cara de IA, escreve uma direcao em 5 linhas,
+    espera aprovacao e refaz em nove passadas ordenadas (espacamento, cor, icones,
+    texto, tipografia, layout, detalhes, visuais, movimento).
+  Licenca: CC BY 4.0 (uso e adaptacao permitidos, inclusive comercial, com credito ao
+    autor, link do repositorio e indicacao das alteracoes)
+  Incorporado ao agnostic-core (adaptacao propria em portugues, com alteracoes):
+    - skills/design/redesenho-anti-slop/SKILL.md + references/ (sinais, passadas,
+      verificacao, rtl)
+    - skills/workflow/redesenhar-tela.md (comando com pausas de aprovacao)
+  Acrescentado pela adaptacao: o erro oposto (pagina nua), movimento com proposito,
+    ancoragem em referencia real do dominio, fidelidade a identidade do cliente,
+    medicao de desempenho sem GPU e verificacao em producao.
+  Nota: a skill original nao foi instalada nem executada por quem escreveu a
+    adaptacao; os scripts de captura de pagina e de video "story" nao foram incorporados
+    nem rodados. Repositorio com pouco mais de tres semanas de existencia na data da
+    leitura; o plugin acompanha a branch main, sem versao fixa.
+
+---
+
 ORIGEM DAS SKILLS INICIAIS
 
 agnostic-core foi inicialmente alimentado com patterns extraidos de projetos reais.
