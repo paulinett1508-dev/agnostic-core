@@ -16,6 +16,8 @@ Uma tela pode ter dois tipos de problema independentes:
 
 São complementares, mas auditam camadas diferentes. Podem ser usadas juntas ou separadas.
 
+Há ainda uma terceira dimensão, **visual e de identidade**: a tela existe e funciona, mas parece gerada por IA, parece template ou está nua (sem imagem, ícone ou movimento). Para ela, use `design/redesenho-anti-slop/SKILL.md` (comando `workflow/redesenhar-tela.md`). Rode-a depois das duas auditorias acima, para não redesenhar o que vai ser removido.
+
 ---
 
 ## Ordem de aplicação

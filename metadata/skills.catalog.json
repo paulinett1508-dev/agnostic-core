@@ -1,7 +1,7 @@
 {
   "_comment": "Gerado por scripts/build-skill-catalog.js a partir de docs/keywords/*.md, docs/precedencia-de-skills.md e das seções 'Skills Relacionadas' de cada skill. Não editar à mão — rode o script de novo após mudar skills/ ou docs/keywords/.",
-  "generated_at": "2026-11-12T09:24:44.775Z",
-  "count": 130,
+  "generated_at": "2026-11-29T12:35:52.591Z",
+  "count": 132,
   "skills": [
     {
       "path": "skills/ai/agnostic-router.md",
@@ -1654,6 +1654,53 @@
       "agnostic_skills_pattern": "design/pincel-generativo-p5brush"
     },
     {
+      "path": "skills/design/redesenho-anti-slop/SKILL.md",
+      "category": "design",
+      "name": "SKILL",
+      "tipo": "tecnica",
+      "tags": [
+        "redesenhar tela",
+        "redesenho de tela",
+        "refazer a tela",
+        "refazer a landing",
+        "refazer a lp",
+        "redesign de tela existente",
+        "tela pronta com cara de ia",
+        "tirar cara de ia de tela pronta",
+        "unslop",
+        "anti slop redesenho",
+        "auditoria de sinais de ia",
+        "direcao em 5 linhas",
+        "nove passadas",
+        "teste de ausencia",
+        "tela nua",
+        "pagina so com texto",
+        "pagina sem imagem",
+        "sem icone e sem animacao",
+        "lp muito ruim",
+        "movimento com proposito",
+        "modo polimento",
+        "polir tela existente"
+      ],
+      "summary": "Processo para redesenhar tela existente: auditoria de sinais, direcao em 5 linhas com aprovacao, 9 passadas ordenadas, verificacao e revisao; cobre tambem a pagina nua, movimento com proposito e verificacao em producao",
+      "related": [
+        "skills/design/sem-cara-de-ia.md",
+        "skills/design/design-grounding/SKILL.md",
+        "skills/design-system/SKILL.md",
+        "skills/design/visual-baseline.md",
+        "skills/design/fontes-de-referencia-de-ui.md",
+        "skills/design/contraste-nao-mede-pulso.md",
+        "skills/frontend/accessibility.md",
+        "skills/ux-ui/ui-ux-quality-gates.md",
+        "skills/audit/humanizer.md",
+        "skills/behavioral/planning-mode-enforcement.md",
+        "skills/testing/e2e-testing.md",
+        "skills/workflow/redesenhar-tela.md"
+      ],
+      "superpowers_equivalent": null,
+      "agnostic_skills_pattern": "design/redesenho-anti-slop/SKILL"
+    },
+    {
       "path": "skills/design/sem-cara-de-ia.md",
       "category": "design",
       "name": "sem-cara-de-ia",
@@ -3182,6 +3229,17 @@
       "related": [],
       "superpowers_equivalent": null,
       "agnostic_skills_pattern": "workflow/fecharsessao"
+    },
+    {
+      "path": "skills/workflow/redesenhar-tela.md",
+      "category": "workflow",
+      "name": "redesenhar-tela",
+      "tipo": "tecnica",
+      "tags": [],
+      "summary": "Conduz o redesenho de uma tela que já existe (e tem cara de IA, de template ou está nua) em etapas curtas, **parando para o dono aprovar antes de qualquer edição**. É o comando do método descrito em `skills/design/redese",
+      "related": [],
+      "superpowers_equivalent": null,
+      "agnostic_skills_pattern": "workflow/redesenhar-tela"
     }
   ]
 }

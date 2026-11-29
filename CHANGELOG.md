@@ -9,6 +9,28 @@ versionamento [SemVer](https://semver.org/lang/pt-BR/).
 
 ### Adicionado
 
+- **`skills/design/redesenho-anti-slop/SKILL.md`** (+ `references/`: `sinais`, `passadas`,
+  `verificacao`, `rtl`) e **`skills/workflow/redesenhar-tela.md`** (comando) — processo para
+  **redesenhar uma tela que já existe** e tem cara de IA, de template ou está nua:
+  auditoria de sinais, direção em 5 linhas com **pausa obrigatória de aprovação**, as 3 prévias
+  claro/escuro só quando o layout muda (e como tratar refinamento de layout já escolhido), nove
+  passadas ordenadas com critério de pronto mensurável (espaçamento, cor, ícones, texto,
+  tipografia, layout, detalhes, visuais, movimento), verificação (capturas por largura × tema ×
+  movimento, axe, teclado) e revisão do diff. Complementa `sem-cara-de-ia.md` (gerar do zero);
+  esta é o processo sobre o que já existe. Método base adaptado do **Unslop** (Damir Sokolovsky,
+  CC BY 4.0, <https://github.com/heydamir/unslop>), reescrito em português, com crédito, link e
+  indicação das alterações. Acrescenta o que o original não cobre: **o erro oposto** (página só
+  texto, sem imagem, ícone ou movimento, com o teste de ausência), **movimento com propósito**
+  (regra que reconcilia o "sem loops" do Unslop com o pedido de animação: entrada única, exceção
+  só se for o conceito da marca, sempre atrás de `prefers-reduced-motion`), **referência real do
+  domínio** (abstração que perde o que define o objeto, com o teste de leitura cega),
+  **fidelidade à identidade e ao material do cliente** antes dos do estúdio, **medir desempenho
+  sem GPU por contagem de operações** (e sprites pré-renderizados em canvas) e **verificar em
+  produção** (assets que dão 404 só no ambiente publicado). **Não testado:** a skill original não
+  foi instalada nem executada por quem escreveu esta adaptação (os scripts dela não foram
+  rodados), e a síntese não foi validada em outro projeto além daquele em que nasceu. Entry em
+  `docs/skills-index.md`, `docs/keywords/design.md` (e contador em `docs/keywords-map.md`),
+  `docs/resources.md` e `docs/como-auditar-uma-tela.md`.
 - **`skills/design/design-grounding/SKILL.md`** + **`agents/reviewers/design-review.md`**
   (autoria propria) — extrai o design system real do codigo (com contagem de
   uso por cor/tipografia/espacamento/componente) pra um `DESIGN.md`, ancora
