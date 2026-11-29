@@ -29,7 +29,7 @@ que o gerador nao reconhece, ele apenas avisa.
 
 ---
 
-SKILLS (103)
+SKILLS (104)
 
 Seguranca
   skills/security/api-hardening.md          Hardening de endpoints: autenticacao, headers, rate limiting, validacao de input
@@ -162,6 +162,7 @@ MCP / Integracoes
   skills/mcp/github-app-install.md           GitHub App do Claude Code: /install-github-app, acesso a issues/PRs/branches
   skills/mcp/notebooklm-harness.md           NotebookLM (gemini-notebook-mcp) como base de conhecimento curada: auth, curadoria de fontes, hierarquia de fontes de verdade e roteamento de consulta
   skills/mcp/dependency-health-audit.md      Auditoria mensal via MCP: mudancas de API, deprecations e CVEs antes de virarem bugs
+  skills/mcp/email-agentico-mcp.md           E-mail proprio com assistente de IA e servidor MCP: IA propoe rascunho, envio sempre revisado por pessoa (aprovacao com hash, chave MCP com escopo, rascunho automatico)
   skills/browser-mcp/SKILL.md               Browser MCP + Chrome DevTools MCP: automacao de browser e debug tecnico direto do Claude Code
 
 Plataformas

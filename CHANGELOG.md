@@ -9,6 +9,14 @@ versionamento [SemVer](https://semver.org/lang/pt-BR/).
 
 ### Adicionado
 
+- **`skills/mcp/email-agentico-mcp.md`** — padrão para projetos que precisam de e-mail próprio
+  com assistente de IA e/ou servidor MCP: a IA só propõe rascunho e o envio é sempre aprovado por
+  pessoa (aprovação vinculada a hash do payload, expiração, uso único, deduplicação), nove
+  ferramentas sem envio, chave MCP com escopo (caixas ∩ ferramentas ∩ permissões do dono), rate
+  limit e checagem de `Origin`/`Host`, rascunho automático desligado por padrão e idempotente,
+  defesa contra prompt injection por autoridade no código. Referência: `hieunc229/mailflare`
+  (AGPL-3.0), só o padrão, sem cópia de código. **Não testado:** leitura de README, `AGENTS.md`,
+  `AGENTIC.md`, doc de MCP e rota `/mcp`; `server.ts`, `auth.ts` e `tools.ts` não foram lidos.
 - **`skills/design/redesenho-anti-slop/SKILL.md`** (+ `references/`: `sinais`, `passadas`,
   `verificacao`, `rtl`) e **`skills/workflow/redesenhar-tela.md`** (comando) — processo para
   **redesenhar uma tela que já existe** e tem cara de IA, de template ou está nua:
