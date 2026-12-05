@@ -102,6 +102,19 @@ versionamento [SemVer](https://semver.org/lang/pt-BR/).
 
 ### Corrigido
 
+- **`templates/hermes/embassy_poller.py` falhava em silêncio.** Três defeitos, achados na
+  investigação da `Amilcar-Constellation#289` (o poller ficou ~3 meses sem criar nenhuma issue
+  `[embassy]` e ninguém percebeu): (1) criava a issue com a CLI `gh`, que o roteiro de deploy
+  nunca checou — nem `--dry-run` nem a rodada de baseline a chamam, então o caminho real nunca era
+  exercitado; agora usa a API REST (só biblioteca padrão). (2) em `push` e `release` o estado
+  avançava **antes** de criar a issue e era salvo mesmo com falha, perdendo o evento para sempre;
+  agora só avança depois do sucesso (e as issues fechadas registram a chave logo após cada
+  despacho, sem duplicar no retry). (3) qualquer falha — token expirado/sem permissão, manifest
+  ausente ou vazio, estado ilegível — saía com código 0; agora sai com 1 e grava
+  `heartbeat.json` (`status` ok|error, `last_run`) a cada ciclo. Novo `--check` valida token,
+  permissão de escrita no repo agregador e acesso a cada repo do manifest, sem criar issue.
+  Testado contra um servidor GitHub simulado (16 cenários) em Python 3.11 e 3.14; **não testado**
+  em Python 3.9 (mínimo declarado) nem contra a API real do GitHub.
 - **Injeção de comando no template `.github/workflows/update-agnostic-core.yml`.**
   `VERSION` e as mensagens de commit do submódulo eram interpoladas com `${{ }}`
   direto no script bash e no `--body` do `gh pr create` — um commit ou `VERSION`
