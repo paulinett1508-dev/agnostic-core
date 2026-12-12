@@ -46,11 +46,56 @@ rodar `git submodule update --remote .agnostic-core` fica pro usuário, fora do
 ### 3. Fila prioritária — uma chamada, não quatro
 
 ```bash
-gh issue list --state open --search "label:scheduled,observatory-alert"
+gh issue list --state open --limit 100 \
+  --search "label:scheduled,observatory-alert,spiderx" \
+  --json number,title,labels,body \
+  -q '.[] | (((.body//"")|split("\n")|map(select(test("^\\*\\*(Urgência|Quando):")))|join(" · "))) as $s | "#\(.number) \(.title) [\((.labels|map(.name))|join(","))] \($s)"'
 ```
 
-- `scheduled` com data vencida → topo da fila. Conferir o campo **Quando:** no corpo.
+O filtro traz só a linha de carimbo do corpo (**Urgência:** ou **Quando:**),
+nunca o corpo inteiro — o orçamento de contexto continua valendo.
+
+- **`spiderx` primeiro, antes do resto do briefing.** São issues nascidas de
+  conversa do dono com o agente pessoal dele (SpiderX), longe do computador:
+  correção ou ideia do momento, que não pode cair numa fila afastada nem se
+  perder na conversa. Ordenar pelo carimbo: **AGORA** (fazer na próxima
+  sessão), depois **PRÓXIMA** (fila curta); **ACERVO** entra só como contagem.
+  Issue `spiderx` sem linha **Urgência:** é antiga, anterior à convenção:
+  listar como "sem carimbo — triar", nunca presumir urgência nem esconder.
+- `scheduled` com data vencida → logo depois. Conferir o campo **Quando:**.
 - `observatory-alert` → reportar antes de agir.
+
+**Existir a issue não é ordem de executar.** Urgência no título ou no carimbo
+é informação para o dono escolher; quem escolhe o trabalho da sessão é ele.
+Se `gh` estiver indisponível ou sem rede, dizer no briefing que a fila
+**não foi conferida** — nunca fingir fila vazia.
+
+#### Convenção da issue do Spider (fonte única)
+
+Quem cria issue a partir de conversa com o dono — o SpiderX ou agente
+equivalente — usa título `[IDEIA SPIDERX] ...` (ou correção identificada como
+tal), label `spiderx`, e este bloco fixo no topo do corpo:
+
+```markdown
+**Origem:** conversa em YYYY-MM-DD
+**Urgência:** AGORA | PRÓXIMA | ACERVO — <o porquê em uma linha>
+**Dependências:** nenhuma | #N, decisão do dono, ...
+
+## Prompt pronto para o Claude Code
+
+<autossuficiente: contexto, escopo, freios e critério de aceite — colar e
+trabalhar, sem o dono precisar reexplicar a conversa>
+```
+
+- **A urgência é a real, não a do entusiasmo.** Se tudo nascer AGORA, AGORA
+  morre: item que depende de outro é PRÓXIMA, curadoria sem pressa é ACERVO.
+  O que a marca garante é visibilidade na abertura, não furar a dependência.
+- O prompt pronto carrega os freios da casa do projeto (o que não tocar, o
+  que exige aprovação, como provar que funcionou). Issue sem prompt pronto
+  devolve ao dono o trabalho de reexplicar — é o limbo com outro nome.
+- Em repositório público, origem é só "conversa em <data>": nada de canal,
+  contexto privado ou projeto de terceiros no corpo.
+- Esta seção é a definição canônica. Outras skills referenciam, não copiam.
 
 **Regra de deduplicação (obrigatória):** alertas repetidos do mesmo assunto
 (ex.: quatro "CI falhou" na mesma madrugada) contam como **um** item. Reportar a
@@ -58,14 +103,14 @@ mais recente + a contagem, nunca listar uma a uma nem abrir o corpo de cada.
 Alerta crônico é ruído de automação, não bloqueio de sessão: reportar em uma
 linha e seguir, salvo se o usuário mandar tratar.
 
-Uma chamada com `label:a,b` cobre os dois rótulos. Rodar uma consulta por rótulo
+Uma chamada com `label:a,b,c` cobre os três rótulos. Rodar uma consulta por rótulo
 paga round-trip e listagem repetidos para o mesmo conjunto de issues.
 
 ### 4. Backlog vivo — uma chamada, compacta, sem truncar
 
 ```bash
 gh issue list --state open --limit 100 \
-  --search "-label:observatory -label:observatory-alert" \
+  --search "-label:observatory -label:observatory-alert -label:spiderx -label:scheduled" \
   --json number,title,labels \
   -q '.[] | "#\(.number) \(.title)\(if (.labels|length)>0 then " ["+((.labels|map(.name))|join(","))+"]" else "" end)"'
 ```
@@ -107,6 +152,13 @@ guard-rail destrutivo, verificar o estado atual em produção.
 
 ```
 SESSÃO RETOMADA — <data/hora real>
+
+DO SPIDER (conversas longe do computador)
+- [AGORA] #N título — <porquê em uma linha>
+- [PRÓXIMA] #N título — <porquê; dependência se houver>
+- [sem carimbo — triar] #N título
+- ACERVO: N issues (só contagem)
+<ou: fila do Spider não conferida — gh indisponível/sem rede>
 
 ONDE PARAMOS
 <2-3 linhas do estado em voo do handoff>
@@ -175,7 +227,8 @@ apontar incidente aberto:
 - Handoff é ponto de partida, não verdade absoluta: verificar produção antes de
   agir em guard-rails.
 - A saída do `/abrirsessao` é um briefing, não autorização de execução. Propor e
-  aguardar "sim".
+  aguardar "sim" — inclusive para issue `spiderx` carimbada AGORA: carimbo é
+  visibilidade, não ordem.
 - **ORÇAMENTO DE CONTEXTO — a abertura é barata ou não é abertura.** Nenhum passo
   do `/abrirsessao` lê um arquivo inteiro com mais de ~300 linhas. Backlog,
   changelog, histórico técnico e documento de análise entram por
