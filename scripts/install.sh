@@ -250,9 +250,9 @@ if [ -n "$CLAUDE_FILE" ]; then
     echo "" >> "$CLAUDE_FILE"
 
     echo "Produtividade:" >> "$CLAUDE_FILE"
-    echo "  Claude Code Tips:      .agnostic-core/skills/workflow/claude-code-productivity.md" >> "$CLAUDE_FILE"
-    echo "  Context Management:    .agnostic-core/skills/workflow/context-management.md" >> "$CLAUDE_FILE"
-    echo "  Model Routing:         .agnostic-core/skills/ai/model-routing.md" >> "$CLAUDE_FILE"
+    echo "  Claude Code Tips:      .agnostic-core/skills/behavioral/claude-code-productivity.md" >> "$CLAUDE_FILE"
+    echo "  Context Management:    .agnostic-core/skills/behavioral/context-management.md" >> "$CLAUDE_FILE"
+    echo "  Model Routing:         .agnostic-core/skills/behavioral/model-routing.md" >> "$CLAUDE_FILE"
     $HAS_TURBO && echo "  Monorepo:              .agnostic-core/skills/devops/monorepo.md" >> "$CLAUDE_FILE"
     echo "" >> "$CLAUDE_FILE"
 

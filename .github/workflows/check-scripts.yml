@@ -4,13 +4,22 @@ name: Check Scripts
 # na raiz do repositorio dela, com git em jogo. Um erro de sintaxe nao aparece
 # em lint de Markdown nem em check-refs — aparece no terminal de quem instalou.
 #
-# `bash -n` e `pwsh -NoProfile -Command {...}` so fazem parse: nao executam
-# nada, nao tocam em disco, nao precisam de rede.
+# `bash -n`, o Parser do PowerShell, `node --check` e `ast.parse` so fazem
+# parse: nao executam nada, nao tocam em disco, nao precisam de rede.
+#
+# A lista de arquivos vem de `git ls-files`, nao de `find scripts`: codigo
+# tambem mora em skills (executaveis de skill), em templates (Python) e em
+# hooks sem extensao — estes entram pelo shebang.
 
 on:
   push:
     branches: [master]
   pull_request:
+
+# Somente leitura: o token do job nao precisa escrever nada. Declarar
+# explicitamente evita herdar o padrao da conta, que pode ser escrita.
+permissions:
+  contents: read
 
 jobs:
   bash:
@@ -27,7 +36,15 @@ jobs:
               echo "FALHA $f"
               fail=1
             fi
-          done < <(find scripts -name '*.sh' -type f | sort)
+          done < <(
+            git ls-files | while IFS= read -r f; do
+              case "${f##*/}" in
+                *.sh) echo "$f" ;;
+                *.*) ;;
+                *) if head -n1 "$f" | grep -qE '^#!.*/(env )?(ba)?sh( |$)'; then echo "$f"; fi ;;
+              esac
+            done | sort
+          )
           exit $fail
 
   powershell:
@@ -38,7 +55,7 @@ jobs:
         shell: pwsh
         run: |
           $fail = 0
-          foreach ($f in (Get-ChildItem -Path scripts -Filter *.ps1 -Recurse | Sort-Object FullName)) {
+          foreach ($f in (git ls-files '*.ps1' | Sort-Object | ForEach-Object { Get-Item $_ })) {
             $errors = $null
             [System.Management.Automation.Language.Parser]::ParseFile(
               $f.FullName, [ref]$null, [ref]$errors) | Out-Null
@@ -69,7 +86,27 @@ jobs:
               echo "FALHA $f"
               fail=1
             fi
-          done < <(find scripts -name '*.js' -type f | sort)
+          done < <(git ls-files '*.js' '*.mjs' '*.cjs' | sort)
+          exit $fail
+
+  python:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Parse dos scripts Python
+        run: |
+          fail=0
+          while IFS= read -r f; do
+            if python -I -c 'import ast, sys; p = sys.argv[1]; ast.parse(open(p, encoding="utf-8").read(), p)' "$f"; then
+              echo "ok    $f"
+            else
+              echo "FALHA $f"
+              fail=1
+            fi
+          done < <(git ls-files '*.py' | sort)
           exit $fail
 
   # router.py e router.js sao a mesma logica escrita duas vezes, mantida a mao.

@@ -5,6 +5,11 @@ on:
     branches: [master]
   pull_request:
 
+# Somente leitura: o token do job nao precisa escrever nada. Declarar
+# explicitamente evita herdar o padrao da conta, que pode ser escrita.
+permissions:
+  contents: read
+
 jobs:
   lint:
     runs-on: ubuntu-latest

@@ -101,7 +101,7 @@ BLOCO DE INSTALACAO (copiar e colar)
 
   **Excecoes (sempre confirmar):** acao destrutiva (git push -f, rm -rf, drop table), ambiguidade real, impacto em terceiros (mensagens, PRs publicos).
 
-  Referencia completa: skills/communication/response-contract.md no agnostic-core.
+  Referencia completa: skills/behavioral/response-contract.md no agnostic-core.
 
   <!-- END agnostic-core/response-contract -->
 

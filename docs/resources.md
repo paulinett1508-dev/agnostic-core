@@ -127,4 +127,4 @@ agnostic-core foi inicialmente alimentado com patterns extraidos de projetos rea
 Skills como api-hardening, owasp-checklist, query-compliance e pre-deploy-checklist foram
 derivadas de boas praticas de producao e documentacao tecnica de codigo aberto.
 
-Para contribuir com novas skills, consulte docs/CONTRIBUTING.md.
+Para contribuir com novas skills, consulte [CONTRIBUTING.md](../CONTRIBUTING.md).
