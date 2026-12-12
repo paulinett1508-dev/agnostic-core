@@ -36,7 +36,6 @@
     "scripts/generate-claude-skills.sh",
     "scripts/check-refs.sh",
     "scripts/check-status.sh",
-    "scripts/deploy-eruda-patches.sh",
     "scripts/build-skill-catalog.js",
     "scripts/npx-entry.js",
     "skills",

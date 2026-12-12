@@ -197,9 +197,9 @@ function Add-SkillSection {
   $lines.Add('')
 
   $lines.Add('Produtividade:')
-  $lines.Add('  Claude Code Tips:      .agnostic-core/skills/workflow/claude-code-productivity.md')
-  $lines.Add('  Context Management:    .agnostic-core/skills/workflow/context-management.md')
-  $lines.Add('  Model Routing:         .agnostic-core/skills/ai/model-routing.md')
+  $lines.Add('  Claude Code Tips:      .agnostic-core/skills/behavioral/claude-code-productivity.md')
+  $lines.Add('  Context Management:    .agnostic-core/skills/behavioral/context-management.md')
+  $lines.Add('  Model Routing:         .agnostic-core/skills/behavioral/model-routing.md')
   if ($F.Turbo) { $lines.Add('  Monorepo:              .agnostic-core/skills/devops/monorepo.md') }
   $lines.Add('')
 

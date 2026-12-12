@@ -146,5 +146,5 @@ O próximo passo será levar essa imagem para o Canva e usar o
 
 - `skills/design/paper-mcp-workflow.md` — design de interfaces via MCP no Paper
 - `skills/mcp/ideias-de-mcp.md` — outros MCPs úteis no fluxo de desenvolvimento
-- `skills/workflow/claude-code-productivity.md` — produtividade geral no Claude Code
+- `skills/behavioral/claude-code-productivity.md` — produtividade geral no Claude Code
 - `exemplos/prompts-prontos.md` — prompts prontos para uso imediato

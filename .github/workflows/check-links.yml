@@ -8,6 +8,11 @@ on:
     # Segunda-feira 03:00 UTC - captura link rot em refs externas
     - cron: '0 3 * * 1'
 
+# Somente leitura: o token do job nao precisa escrever nada. Declarar
+# explicitamente evita herdar o padrao da conta, que pode ser escrita.
+permissions:
+  contents: read
+
 jobs:
   lychee:
     runs-on: ubuntu-latest
