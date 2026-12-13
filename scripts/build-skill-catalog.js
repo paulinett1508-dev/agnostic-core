@@ -16,18 +16,35 @@ const KEYWORDS_DIR = path.join(ROOT, "docs", "keywords");
 const PRECEDENCIA_PATH = path.join(ROOT, "docs", "precedencia-de-skills.md");
 const OUT_PATH = path.join(ROOT, "metadata", "skills.catalog.json");
 
-function walkSkillFiles(dir) {
+// O que conta como skill e a mesma regra de scripts/generate-claude-skills.sh
+// (e do check em scripts/check-refs.sh): todo .md em skills/, menos
+// README/INDEX/_* (indices internos) e menos o material de apoio que mora
+// dentro de um diretorio-skill (o que tem SKILL.md) sem ser o proprio SKILL.md.
+// Regras diferentes aqui e no espelho ja produziram contagens que so batiam
+// por compensacao: um README contado de um lado, uma skill faltando do outro.
+function isIndexFile(name) {
+  return name === "README.md" || name === "INDEX.md" || name.startsWith("_");
+}
+
+function walkSkillFiles(dir, insideSkillDir = false) {
   const out = [];
+  const isSkillDir = fs.existsSync(path.join(dir, "SKILL.md"));
   for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
     const full = path.join(dir, entry.name);
     if (entry.isDirectory()) {
-      if (entry.name === "references" || entry.name === "assets") continue;
-      out.push(...walkSkillFiles(full));
-    } else if (entry.name.endsWith(".md")) {
+      out.push(...walkSkillFiles(full, insideSkillDir || isSkillDir));
+    } else if (entry.name.endsWith(".md") && !isIndexFile(entry.name)) {
+      if (insideSkillDir) continue;
+      if (isSkillDir && entry.name !== "SKILL.md") continue;
       out.push(full);
     }
   }
   return out;
+}
+
+function skillName(skillPath) {
+  const base = path.posix.basename(skillPath, ".md");
+  return base === "SKILL" ? path.posix.basename(path.posix.dirname(skillPath)) : base;
 }
 
 function relPath(p) {
@@ -93,14 +110,21 @@ function parseRelated(fileText) {
   return related;
 }
 
+// O titulo e a primeira linha nao vazia, com ou sem "#": parte do acervo abre
+// com o titulo em texto puro, e exigir "#" deixava essas skills sem summary.
+// Frontmatter YAML no topo e pulado antes.
 function firstParagraphAfterTitle(fileText) {
-  const lines = fileText.split("\n");
+  let lines = fileText.replace(/\r/g, "").split("\n");
+  if (lines[0].trim() === "---") {
+    const end = lines.indexOf("---", 1);
+    if (end > 0) lines = lines.slice(end + 1);
+  }
   let sawTitle = false;
   const buf = [];
   for (const line of lines) {
     const trimmed = line.trim();
     if (!sawTitle) {
-      if (trimmed.startsWith("#")) sawTitle = true;
+      if (trimmed) sawTitle = true;
       continue;
     }
     if (!trimmed) {
@@ -122,7 +146,7 @@ function main() {
   for (const abs of files) {
     const skillPath = relPath(abs);
     const category = skillPath.split("/")[1]; // skills/<category>/...
-    const name = path.basename(skillPath, ".md");
+    const name = skillName(skillPath);
     const fileText = fs.readFileSync(abs, "utf8");
     const fromKeywords = keywordsMap.get(skillPath);
     const related = parseRelated(fileText);

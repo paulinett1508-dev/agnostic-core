@@ -70,6 +70,7 @@ Design
   skills/design/fontes-de-referencia-de-ui.md    Onde buscar componente, movimento, curadoria e acabamento antes de desenhar tela; referencia nao e ponto de partida
   skills/design/pincel-generativo-p5brush.md     Ilustracao/animacao com traco de midia natural via p5.brush: builds incompativeis, 11 pinceis nativos, API e armadilhas
   skills/design/redesenho-anti-slop/SKILL.md     Processo para redesenhar tela existente: auditoria de sinais, direcao em 5 linhas com aprovacao, 9 passadas, verificacao; cobre pagina nua, movimento com proposito e producao
+  skills/design/contraste-nao-mede-pulso.md     Razao WCAG mede legibilidade, nao percepcao de mudanca — para pulso use delta L*
 
 Design System
   skills/design-system/SKILL.md             Planejamento colaborativo de design antes de execucao visual
@@ -87,6 +88,7 @@ Banco de Dados
   skills/database/query-compliance.md       Queries seguras, indices, transacoes, migrations
   skills/database/schema-design.md          Design de schema, normalizacao, selecao de ORM, indices, migrations seguras
   skills/database/orcamento-de-leituras-banco.md  Estimar leituras diarias de banco com cota (ex.: Firestore Spark): contagem do servidor, lote, falha isolada
+  skills/database/migration-aplicada-nunca-se-edita.md  Editar migration ja aplicada trava a esteira inteira por checksum; a resposta e migration nova
 
 Testes
   skills/testing/unit-testing.md            Padrao AAA, coverage 80%, mocking, casos de borda
@@ -120,6 +122,7 @@ Git
   skills/git/github-profile/SKILL.md       GitHub user profiles: stats, repositorios, atividade recente
   skills/git/delete-merged-branches.md     Higienizacao de branches remotas mergeadas via PR: dry-run, protegidas, gh CLI
   skills/git/git-commit-push.md            Protocolo operacional de 6 fases: analise, validacoes, mensagem, staging, push, merge
+  skills/git/subagentes-paralelos-e-git.md     Paralelizar edicao sim, commit nao — um working tree e um indice do git so
 
 Documentacao
   skills/documentation/technical-docs.md    README, ADR, JSDoc, CHANGELOG (Keep a Changelog)
@@ -156,6 +159,7 @@ AI / LLM
   skills/ai/ai-integration-patterns.md      API keys, retry, cache, prompt injection, PII, fallback
   skills/ai/agnostic-router.md              Roteamento comportamental de modelo (tier barato/medio/caro) por fase de trabalho + estado de sessao, nao por keyword
   skills/ai/system-one-decision-models.md   Decisao estruturada fora do LLM generativo: choice/score/noul, fan-out, confidence-gated routing, composite scoring (ref.: TypeSafe/Jev)
+  skills/ai/project-status.md               Painel de contexto do projeto no terminal: ativa no inicio da sessao e sob demanda via /status
 
 MCP / Integracoes
   skills/mcp/ideias-de-mcp.md               Ideias de MCP servers: quando criar, categorias, seguranca, estrutura minima
@@ -196,6 +200,7 @@ Comportamental
   skills/behavioral/sais-principle.md           Framework S.A.I.S: Solicitar->Analisar->Identificar->Alterar antes de tocar codigo existente
   skills/behavioral/auto-learning-lessons.md    Documentar correcoes em LESSONS.md e promover erros recorrentes a regras do projeto
   skills/behavioral/planning-mode-enforcement.md Protocolo de planejamento obrigatorio antes de codigo: 3 fases, gate de TaskCreate/TodoWrite
+  skills/behavioral/agnostic-core-obrigatorio.md Regra dura: nunca escrever codigo de implementacao num repo sem confirmar que .agnostic-core existe ali como submodulo
 
 ---
 

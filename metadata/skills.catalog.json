@@ -1,6 +1,6 @@
 {
   "_comment": "Gerado por scripts/build-skill-catalog.js a partir de docs/keywords/*.md, docs/precedencia-de-skills.md e das seções 'Skills Relacionadas' de cada skill. Não editar à mão — rode o script de novo após mudar skills/ ou docs/keywords/.",
-  "generated_at": "2026-11-29T12:35:52.591Z",
+  "generated_at": "2026-12-12T15:28:34.573Z",
   "count": 132,
   "skills": [
     {
@@ -75,7 +75,7 @@
       "name": "system-one-decision-models",
       "tipo": "tecnica",
       "tags": [],
-      "summary": null,
+      "summary": "Objetivo: usar um modelo de decisão estruturada (nao um LLM de texto livre) para classificar, pontuar ou julgar conteudo de forma decidivel em codigo — roteamento, triagem, scoring, checagem de condicao — mantendo o codi",
       "related": [],
       "superpowers_equivalent": null,
       "agnostic_skills_pattern": "ai/system-one-decision-models"
@@ -109,7 +109,7 @@
     {
       "path": "skills/audit/dead-code-auditor/SKILL.md",
       "category": "audit",
-      "name": "SKILL",
+      "name": "dead-code-auditor",
       "tipo": "tecnica",
       "tags": [
         "dead code",
@@ -475,7 +475,7 @@
     {
       "path": "skills/audit/zombie-code-auditor/SKILL.md",
       "category": "audit",
-      "name": "SKILL",
+      "name": "zombie-code-auditor",
       "tipo": "tecnica",
       "tags": [
         "codigo zumbi",
@@ -1220,17 +1220,6 @@
       "agnostic_skills_pattern": "behavioral/prompt-engineering"
     },
     {
-      "path": "skills/behavioral/README.md",
-      "category": "behavioral",
-      "name": "README",
-      "tipo": "behavioral",
-      "tags": [],
-      "summary": "Skills desta categoria moldam o comportamento da AI — não o código do projeto.",
-      "related": [],
-      "superpowers_equivalent": null,
-      "agnostic_skills_pattern": "behavioral/README"
-    },
-    {
       "path": "skills/behavioral/response-contract.md",
       "category": "behavioral",
       "name": "response-contract",
@@ -1283,7 +1272,7 @@
     {
       "path": "skills/browser-mcp/SKILL.md",
       "category": "browser-mcp",
-      "name": "SKILL",
+      "name": "browser-mcp",
       "tipo": "tecnica",
       "tags": [
         "browser mcp",
@@ -1439,7 +1428,7 @@
     {
       "path": "skills/design-system/SKILL.md",
       "category": "design-system",
-      "name": "SKILL",
+      "name": "design-system",
       "tipo": "tecnica",
       "tags": [
         "design system",
@@ -1487,7 +1476,7 @@
     {
       "path": "skills/design/design-grounding/SKILL.md",
       "category": "design",
-      "name": "SKILL",
+      "name": "design-grounding",
       "tipo": "tecnica",
       "tags": [
         "melhorar o visual",
@@ -1656,7 +1645,7 @@
     {
       "path": "skills/design/redesenho-anti-slop/SKILL.md",
       "category": "design",
-      "name": "SKILL",
+      "name": "redesenho-anti-slop",
       "tipo": "tecnica",
       "tags": [
         "redesenhar tela",
@@ -1826,7 +1815,7 @@
       "name": "deploy-script-hardening",
       "tipo": "tecnica",
       "tags": [],
-      "summary": null,
+      "summary": "Três armadilhas reais de scripts de deploy que rodam via SSH num host compartilhado (checkout único, múltiplas sessões/pessoas podem disparar deploy) e fazem `git pull` de si mesmos antes de buildar. Cada uma é silencios",
       "related": [],
       "superpowers_equivalent": null,
       "agnostic_skills_pattern": "devops/deploy-script-hardening"
@@ -1935,7 +1924,7 @@
       "name": "restricted-shell-scripting",
       "tipo": "tecnica",
       "tags": [],
-      "summary": null,
+      "summary": "Como automatizar comandos via SSH em dispositivos que caem num menu numerado em vez de shell direto (firewalls, roteadores, appliances de rede tipo pfSense/Netgate), sem sshpass/expect instalados, e sem quebrar em shells",
       "related": [],
       "superpowers_equivalent": null,
       "agnostic_skills_pattern": "devops/restricted-shell-scripting"
@@ -2503,7 +2492,7 @@
     {
       "path": "skills/git/github-profile/SKILL.md",
       "category": "git",
-      "name": "SKILL",
+      "name": "github-profile",
       "tipo": "tecnica",
       "tags": [
         "github profile",
@@ -2596,6 +2585,17 @@
       "related": [],
       "superpowers_equivalent": null,
       "agnostic_skills_pattern": "mcp/dependency-health-audit"
+    },
+    {
+      "path": "skills/mcp/email-agentico-mcp.md",
+      "category": "mcp",
+      "name": "email-agentico-mcp",
+      "tipo": "tecnica",
+      "tags": [],
+      "summary": "Padrão para projetos que precisam de **e-mail próprio** (caixas em domínio próprio, não só envio transacional) e querem **agentes de IA** e/ou um **servidor MCP** sobre ele, sem deixar a IA enviar nada sozinha.",
+      "related": [],
+      "superpowers_equivalent": null,
+      "agnostic_skills_pattern": "mcp/email-agentico-mcp"
     },
     {
       "path": "skills/mcp/github-app-install.md",

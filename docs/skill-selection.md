@@ -50,12 +50,13 @@ primeiro parágrafo do próprio arquivo (nunca fabricado).
 
 ## Limitações conhecidas
 
-- **Cobertura parcial de tags:** 12 das 112 skills (majoritariamente
+- **Cobertura parcial de tags:** parte das skills (majoritariamente
   `behavioral`/`workflow`, invocadas por instrução direta, não por keyword) não
-  têm entrada em `docs/keywords/*.md` — ficam no catálogo com `tags: []`. Não é bug,
+  tem entrada em `docs/keywords/*.md` — fica no catálogo com `tags: []`. O
+  `npm run build-catalog` imprime quantas são a cada geração. Não é bug,
   é reflexo de não precisarem de roteamento por palavra-chave.
 - **`related` é conservador:** só existe quando o próprio arquivo já documentava a
-  relação (9 de 112 skills hoje). Não há grafo de dependência transitiva nem
+  relação (minoria das skills hoje). Não há grafo de dependência transitiva nem
   detecção automática de sobreposição semântica — isso seria trabalho de síntese
   (bom candidato pra uma consulta pontual ao NotebookLM, materializada de volta
   aqui depois, não um processo automático rodando a cada geração).
