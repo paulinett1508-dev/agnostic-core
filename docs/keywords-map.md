@@ -56,4 +56,6 @@ ativo em silencio, e o da categoria do assunto em pauta quando o assunto surgir.
 | Plataformas | [`docs/keywords/plataformas.md`](keywords/plataformas.md) | 3 | tecnica |
 | Automacao | [`docs/keywords/automacao.md`](keywords/automacao.md) | 3 | tecnica |
 
-Total: 113 skills mapeadas em 19 categorias. Contagem = blocos de cada arquivo em `docs/keywords/`.
+Contagem por categoria = blocos de cada arquivo em `docs/keywords/`, conferida pelo
+`npm run check-refs`. Nem toda skill tem bloco aqui: o total do acervo é o `count` de
+`metadata/skills.catalog.json`.
