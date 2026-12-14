@@ -9,6 +9,10 @@
 #
 # O workflow cria um Pull Request (nao push direto) para que o time
 # possa revisar as mudancas antes de absorver a nova versao.
+# Mantem um unico PR de atualizacao aberto: o da semana substitui (fecha)
+# o anterior, que ainda nao tinha sido mergeado.
+#
+# Sem arquivo VERSION no submodulo, a versao exibida e o SHA curto.
 # ==============================================================================
 
 name: Atualizar agnostic-core
@@ -39,7 +43,7 @@ jobs:
           cd .agnostic-core
           echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
           echo "short=$(git rev-parse --short HEAD)" >> "$GITHUB_OUTPUT"
-          echo "version=$(cat VERSION 2>/dev/null || echo 'sem versao')" >> "$GITHUB_OUTPUT"
+          echo "version=$(cat VERSION 2>/dev/null || git rev-parse --short HEAD)" >> "$GITHUB_OUTPUT"
 
       - name: Atualizar submodulo
         run: git submodule update --remote .agnostic-core
@@ -50,7 +54,7 @@ jobs:
           cd .agnostic-core
           echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
           echo "short=$(git rev-parse --short HEAD)" >> "$GITHUB_OUTPUT"
-          echo "version=$(cat VERSION 2>/dev/null || echo 'sem versao')" >> "$GITHUB_OUTPUT"
+          echo "version=$(cat VERSION 2>/dev/null || git rev-parse --short HEAD)" >> "$GITHUB_OUTPUT"
 
       - name: Verificar se houve mudanca
         id: check
@@ -86,6 +90,19 @@ jobs:
         run: |
           valida() { [[ "$1" =~ ^[0-9A-Za-z._\ -]{1,40}$ ]] || { echo "Valor invalido: $1"; exit 1; }; }
           valida "$OLD_VERSION"; valida "$NEW_VERSION"
+
+          # Um PR de atualizacao por vez. Sem isto, cada semana abria um PR novo
+          # ao lado dos anteriores (mesmo diff de 1 linha), e todos entravam em
+          # conflito apos qualquer merge. Fecha os abertos deste workflow e apaga
+          # as branches deles antes de abrir o da semana — inclusive o de uma
+          # execucao anterior no mesmo dia, cuja branch teria o mesmo nome.
+          gh pr list --state open --limit 100 \
+            --json number,headRefName \
+            --jq '.[] | select(.headRefName | startswith("chore/update-agnostic-core-")) | .number' \
+          | while read -r antigo; do
+              gh pr close "$antigo" --delete-branch \
+                --comment "Substituido pela atualizacao de $(date +%Y-%m-%d)."
+            done
 
           BRANCH="chore/update-agnostic-core-$(date +%Y%m%d)"
           git checkout -b "$BRANCH"
