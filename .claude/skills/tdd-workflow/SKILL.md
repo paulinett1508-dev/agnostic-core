@@ -47,6 +47,24 @@ TDD nao faz sentido:
 
 ---
 
+ONDE TESTAR: COSTURAS COMBINADAS ANTES
+
+Costura e a fronteira publica onde o comportamento e observado sem enfiar a mao
+por dentro: a funcao exportada, o endpoint, o comando. Teste mora na costura,
+nunca no interno.
+
+Antes do primeiro teste, listar as costuras que serao testadas e combinar com
+quem pediu a tarefa, cada uma com uma linha sobre o que ela pega e o que deixa
+passar. Nao da para testar tudo; combinar as costuras e o que leva o esforco de
+teste para o caminho critico e a logica complexa, em vez de para cada caso de
+borda trivial.
+
+  Costura: calcularPontuacao(jogador, rodada)
+    pega:    regra de capitao, jogador ausente, rodada inexistente
+    deixa:   persistencia da pontuacao (coberta pelo teste de integracao)
+
+---
+
 PASSO A PASSO COMPLETO
 
 1. Entenda o comportamento antes de escrever qualquer codigo.
@@ -100,6 +118,26 @@ Teste o comportamento, nao o nome do metodo:
 
 ---
 
+ANTI-PADROES
+
+- **Preso a implementacao:** mocka colaborador interno, testa metodo privado ou
+  confere por um canal lateral (consultar o banco em vez de usar a interface).
+  Sinal: o teste quebra num refactor que nao mudou comportamento.
+- **Tautologico:** a assercao recalcula o esperado do mesmo jeito que o codigo
+  (`expect(somar(a, b)).toBe(a + b)`), entao passa por construcao e nunca discorda.
+  O valor esperado vem de fonte independente: literal conhecido, exemplo
+  trabalhado a mao, a especificacao.
+- **Mock que deriva:** o mock da fronteira devolve, lanca ou grava algo que a
+  dependencia real nunca faria, e o teste passa contra um comportamento que nao
+  existe. O comportamento do mock tambem vem de fonte independente: resposta
+  gravada, documentacao ou tipos da dependencia, teste de contrato.
+- **Fatia horizontal:** escrever todos os testes primeiro e depois toda a
+  implementacao. Teste em lote verifica comportamento imaginado. Trabalhar em
+  fatia vertical: um teste, uma implementacao minima, repete, cada ciclo
+  aprendendo com o anterior.
+
+---
+
 TDD COM DEPENDENCIAS EXTERNAS
 
 Quando a unidade depende de banco, API ou servico externo, mocke a dependencia no teste:
@@ -141,8 +179,15 @@ Processo de refactoring:
 CHECKLIST TDD POR FEATURE
 
 - [ ] Comportamentos listados como descricoes de teste antes de codar
+- [ ] Costuras combinadas antes do primeiro teste (o que cada uma pega e deixa passar)
+- [ ] Valores esperados e comportamento de mock vindos de fonte independente
 - [ ] Primeiro teste escrito falha (RED confirmado)
 - [ ] Implementacao minima para verde (sem over-engineering)
 - [ ] Refactoring feito com testes passando
 - [ ] Casos de borda cobertos: zero, null, limite, erro
 - [ ] Nenhum teste pulado (skip/xtest) sem issue rastreando
+
+---
+
+Referencias
+- https://github.com/mattpocock/skills (Matt Pocock, MIT — skill `tdd`: costuras combinadas e anti-padroes)

@@ -198,6 +198,15 @@ versionamento [SemVer](https://semver.org/lang/pt-BR/).
 
 ### Alterado
 
+- **`skills/testing/tdd-workflow.md`** — delta da skill `tdd` de Matt Pocock (MIT) (#413):
+  - **costuras combinadas antes do primeiro teste**, cada uma com o que pega e o que deixa passar;
+  - **anti-padrões:** preso à implementação, tautológico, mock que deriva da dependência real,
+    fatia horizontal em vez de vertical;
+  - **2 itens no checklist.**
+
+  O ciclo red-green-refactor da skill fica como está. O "refactor fora do laço" do upstream não
+  entrou.
+
 - **`skills/audit/pre-implementation.md`** — delta do Ponytail (#413). A escada já tinha sido
   curada em julho, in-place, por decisão registrada em
   `docs/superpowers/specs/2026-07-24-ponytail-ladder-audit-design.md`. Agora entra só o que a
