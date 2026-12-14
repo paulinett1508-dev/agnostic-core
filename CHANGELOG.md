@@ -205,6 +205,11 @@ versionamento [SemVer](https://semver.org/lang/pt-BR/).
 
 ### Alterado
 
+- **`docs/resources.md`** — registra o Hallmark (incorporado em `gates.md`) e o Impeccable
+  (pbakaus, Apache-2.0) como **só referência**: o detector roda por hook e o catálogo tem
+  telemetria, o que fere "nada roda sozinho"; adotar o detector é decisão de ferramenta do
+  projeto (#413).
+
 - **`skills/workflow/fecharsessao.md`** — passo 8 (handoff) ganha o delta da skill `handoff` de
   Matt Pocock (MIT) (#413):
   - **redigir segredos e dados pessoais antes de gravar,** porque o handoff é commitado e, em
