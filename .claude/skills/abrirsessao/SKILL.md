@@ -45,12 +45,75 @@ rodar `git submodule update --remote .agnostic-core` fica pro usuário, fora do
 
 ### 3. Fila prioritária — uma chamada, não quatro
 
-```bash
-gh issue list --state open --search "label:scheduled,observatory-alert"
+**Fila do mentor externo (opcional).** Alguns projetos têm um agente ou
+mentor fora do código que registra issues de conversas longe do computador.
+O acervo não conhece esse mentor nem fixa nome ou label: o projeto consumidor
+que quiser a fila declara a sua label numa linha do próprio `CLAUDE.md`:
+
+```markdown
+Fila do mentor externo: label `<label-do-projeto>`
 ```
 
-- `scheduled` com data vencida → topo da fila. Conferir o campo **Quando:** no corpo.
+Sem essa linha, o mecanismo simplesmente não existe — a chamada abaixo cobre
+só os rótulos de sempre, nenhuma seção externa entra no briefing e a skill se
+comporta como antes.
+
+```bash
+LABEL_EXTERNA=$(sed -n 's/^Fila do mentor externo: label `\([^`]*\)`.*/\1/p' CLAUDE.md 2>/dev/null | head -1)
+LABELS="scheduled,observatory-alert"
+[ -n "$LABEL_EXTERNA" ] && LABELS="$LABELS,$LABEL_EXTERNA"
+gh issue list --state open --limit 100 \
+  --search "label:$LABELS" \
+  --json number,title,labels,body \
+  -q '.[] | (((.body//"")|split("\n")|map(select(test("^\\*\\*(Urgência|Quando):")))|join(" · "))) as $s | "#\(.number) \(.title) [\((.labels|map(.name))|join(","))] \($s)"'
+```
+
+O filtro traz só a linha de carimbo do corpo (**Urgência:** ou **Quando:**),
+nunca o corpo inteiro — o orçamento de contexto continua valendo.
+
+- **Com label declarada, a fila externa primeiro, antes do resto do
+  briefing.** São correções e ideias do momento, registradas fora do código,
+  que não podem cair numa fila afastada nem se perder na conversa. Ordenar
+  pelo carimbo: **AGORA** (fazer na próxima sessão), depois **PRÓXIMA**
+  (fila curta); **ACERVO** entra só como contagem. Issue da label sem linha
+  **Urgência:** é anterior à convenção: listar como "sem carimbo — triar",
+  nunca presumir urgência nem esconder.
+- `scheduled` com data vencida → logo depois. Conferir o campo **Quando:**.
 - `observatory-alert` → reportar antes de agir.
+
+**Existir a issue não é ordem de executar.** Urgência no título ou no carimbo
+é informação para o dono escolher; quem escolhe o trabalho da sessão é ele.
+Se `gh` estiver indisponível ou sem rede, dizer no briefing que a fila
+**não foi conferida** — nunca fingir fila vazia.
+
+#### Convenção da issue do mentor externo (fonte única)
+
+Vale só para projeto que declarou a label. Quem cria issue a partir de
+conversa com o dono usa a label declarada, um título que o projeto reconheça
+e este bloco fixo no topo do corpo:
+
+```markdown
+**Origem:** conversa em YYYY-MM-DD
+**Urgência:** AGORA | PRÓXIMA | ACERVO — <o porquê em uma linha>
+**Dependências:** nenhuma | #N, decisão do dono, ...
+
+## Prompt pronto para o Claude Code
+
+<autossuficiente: contexto, escopo, freios e critério de aceite — colar e
+trabalhar, sem o dono precisar reexplicar a conversa>
+```
+
+- **A urgência é a real, não a do entusiasmo.** Se tudo nascer AGORA, AGORA
+  morre: item que depende de outro é PRÓXIMA, curadoria sem pressa é ACERVO.
+  O que a marca garante é visibilidade na abertura, não furar a dependência.
+- O prompt pronto carrega os freios do projeto (o que não tocar, o que exige
+  aprovação, como provar que funcionou). Issue sem prompt pronto devolve ao
+  dono o trabalho de reexplicar — é o limbo com outro nome.
+- Em repositório público, origem é só "conversa em <data>": nada de canal,
+  contexto privado ou projeto de terceiros no corpo.
+- Nome do mentor, prefixo de título e label são do projeto consumidor, nunca
+  do acervo. Esta seção é a definição canônica do mecanismo; outras skills
+  referenciam, não copiam.
 
 **Regra de deduplicação (obrigatória):** alertas repetidos do mesmo assunto
 (ex.: quatro "CI falhou" na mesma madrugada) contam como **um** item. Reportar a
@@ -58,14 +121,17 @@ mais recente + a contagem, nunca listar uma a uma nem abrir o corpo de cada.
 Alerta crônico é ruído de automação, não bloqueio de sessão: reportar em uma
 linha e seguir, salvo se o usuário mandar tratar.
 
-Uma chamada com `label:a,b` cobre os dois rótulos. Rodar uma consulta por rótulo
+Uma chamada com `label:a,b` (ou `a,b,c`, com fila externa) cobre os rótulos. Rodar uma consulta por rótulo
 paga round-trip e listagem repetidos para o mesmo conjunto de issues.
 
 ### 4. Backlog vivo — uma chamada, compacta, sem truncar
 
 ```bash
+LABEL_EXTERNA=$(sed -n 's/^Fila do mentor externo: label `\([^`]*\)`.*/\1/p' CLAUDE.md 2>/dev/null | head -1)
+BUSCA="-label:observatory -label:observatory-alert -label:scheduled"
+[ -n "$LABEL_EXTERNA" ] && BUSCA="$BUSCA -label:$LABEL_EXTERNA"
 gh issue list --state open --limit 100 \
-  --search "-label:observatory -label:observatory-alert" \
+  --search "$BUSCA" \
   --json number,title,labels \
   -q '.[] | "#\(.number) \(.title)\(if (.labels|length)>0 then " ["+((.labels|map(.name))|join(","))+"]" else "" end)"'
 ```
@@ -107,6 +173,13 @@ guard-rail destrutivo, verificar o estado atual em produção.
 
 ```
 SESSÃO RETOMADA — <data/hora real>
+
+FILA DO MENTOR EXTERNO <só se o projeto declarou a label; sem declaração, omitir a seção>
+- [AGORA] #N título — <porquê em uma linha>
+- [PRÓXIMA] #N título — <porquê; dependência se houver>
+- [sem carimbo — triar] #N título
+- ACERVO: N issues (só contagem)
+<ou: fila externa não conferida — gh indisponível/sem rede>
 
 ONDE PARAMOS
 <2-3 linhas do estado em voo do handoff>
@@ -175,7 +248,8 @@ apontar incidente aberto:
 - Handoff é ponto de partida, não verdade absoluta: verificar produção antes de
   agir em guard-rails.
 - A saída do `/abrirsessao` é um briefing, não autorização de execução. Propor e
-  aguardar "sim".
+  aguardar "sim" — inclusive para issue da fila externa carimbada AGORA:
+  carimbo é visibilidade, não ordem.
 - **ORÇAMENTO DE CONTEXTO — a abertura é barata ou não é abertura.** Nenhum passo
   do `/abrirsessao` lê um arquivo inteiro com mais de ~300 linhas. Backlog,
   changelog, histórico técnico e documento de análise entram por

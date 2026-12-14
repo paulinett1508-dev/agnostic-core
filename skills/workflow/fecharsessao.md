@@ -33,6 +33,17 @@ Se o projeto usa versionamento por issue (ex.: `scripts/version-bump.sh`):
 bash scripts/version-bump.sh <N>
 ```
 
+**Fila do mentor externo (só se declarada).** Se o `CLAUDE.md` do projeto
+declarar a linha da fila do mentor externo, conferir se alguma
+issue dessa label foi tocada nesta sessão — convenção e carimbos em
+`skills/workflow/abrirsessao.md`, seção "Convenção da issue do mentor
+externo". Tocada e não concluída → comentário curto na própria issue com o
+estado real (o que andou, o que falta, o que trava), para a próxima abertura
+não depender de memória de sessão. Concluída → fecha como acima. Nenhuma
+andou → dizer isso no resumo de encerramento; silêncio sobre a fila é como
+ela volta ao limbo. Sem `gh` ou sem rede, registrar que não foi conferida,
+nunca que estava vazia. Sem declaração no `CLAUDE.md`, este passo não existe.
+
 ### 3. Issues — criar pendências
 
 Todo trabalho discutido mas não implementado DEVE virar issue antes de sair.
@@ -215,6 +226,7 @@ SESSÃO ENCERRADA
 - Commits pushed: <N>
 - Issues fechadas: #X, #Y
 - Issues criadas: #A, #B
+- Fila externa: <#N andou/fechou, "nenhuma andou" ou "não conferida" — omitir sem label declarada>
 - Rotinas: <criadas nesta sessão (link) / órfãs sinalizadas — omitir linha se nenhuma>
 - Handoff: docs/handoffs/YYYY-MM-DD-HHh.md
 - Status: [ENTREGUE | PARCIAL | BLOQUEADA | SEM MUDANÇAS]
@@ -241,6 +253,7 @@ decidir.
 
 - Nunca sair com working tree suja
 - Nunca sair com trabalho discutido sem issue correspondente
+- Issue da fila externa tocada e não concluída sai com estado registrado nela mesma
 - O handoff é o contrato com a próxima sessão — ser específico, não genérico
 - Issues cross-repo: usar `--repo` correto; nunca criar no repo errado por conveniência
 - Guard-rails no handoff são MAIS importantes que o estado em voo — são o que evita ações destrutivas
