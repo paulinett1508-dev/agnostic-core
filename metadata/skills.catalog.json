@@ -1,7 +1,7 @@
 {
   "_comment": "Gerado por scripts/build-skill-catalog.js a partir de docs/keywords/*.md, docs/precedencia-de-skills.md e das seções 'Skills Relacionadas' de cada skill. Não editar à mão — rode o script de novo após mudar skills/ ou docs/keywords/.",
-  "generated_at": "2026-12-14T13:53:16.974Z",
-  "count": 134,
+  "generated_at": "2026-12-14T14:26:00.333Z",
+  "count": 135,
   "skills": [
     {
       "path": "skills/ai/agnostic-router.md",
@@ -3069,13 +3069,42 @@
       "agnostic_skills_pattern": "security/politica-de-seguranca"
     },
     {
+      "path": "skills/security/repo-security-audit.md",
+      "category": "security",
+      "name": "repo-security-audit",
+      "tipo": "tecnica",
+      "tags": [
+        "auditar seguranca",
+        "security audit",
+        "auditoria de seguranca",
+        "auditoria do repositorio",
+        "antes de lancar",
+        "pre-lancamento",
+        "threat model",
+        "modelo de ameaca",
+        "validacao adversarial",
+        "refutar achado",
+        "falso positivo de seguranca",
+        "ledger de cobertura"
+      ],
+      "summary": "Auditoria do repositorio inteiro em 6 fases: reconhecimento, caca por unidade, validacao adversarial, registro, reverificacao e relatorio; teste do achado",
+      "related": [
+        "skills/security/security-review.md",
+        "skills/security/owasp-checklist.md",
+        "skills/security/penetration-testing.md",
+        "skills/security/api-hardening.md"
+      ],
+      "superpowers_equivalent": null,
+      "agnostic_skills_pattern": "security/repo-security-audit"
+    },
+    {
       "path": "skills/security/security-review.md",
       "category": "security",
       "name": "security-review",
       "tipo": "tecnica",
       "tags": [
-        "auditar seguranca",
-        "security audit",
+        "revisar seguranca do diff",
+        "security review",
         "revisar seguranca",
         "checar vulnerabilidades",
         "tem vulnerabilidade",
@@ -3089,6 +3118,7 @@
       ],
       "summary": "Revisao de seguranca diff-aware com filtragem de falsos positivos",
       "related": [
+        "skills/security/repo-security-audit.md",
         "skills/security/owasp-checklist.md",
         "skills/security/api-hardening.md",
         "skills/security/penetration-testing.md",

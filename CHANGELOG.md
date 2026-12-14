@@ -9,6 +9,22 @@ versionamento [SemVer](https://semver.org/lang/pt-BR/).
 
 ### Adicionado
 
+- **`skills/security/repo-security-audit.md`** — auditoria de segurança do repositório inteiro,
+  antes de lançamento (#413). Destilada do `cloudflare/security-audit-skill` (MIT), sem o harness:
+  nada de agentes, scripts, schema JSON ou CI. O conteúdo:
+  - **seis fases:** reconhecimento com mapa e ledger de cobertura; caça por unidade com crítica
+    de cobertura; validação adversarial por quem não caçou; registro com campos por veredito;
+    reverificação independente; relatório derivado;
+  - **o teste do achado:** ator de menor confiança, entrada, controle, fronteira, afetado e
+    resultado;
+  - **vereditos:** confirmado, rejeitado e precisa validar (sem severidade, nunca estacionamento
+    de especulação);
+  - **severidade ancorada no impacto demonstrado;**
+  - **10 anti-padrões;**
+  - **exemplos:** um confirmado e um rejeitado.
+
+  A `security-review` ganha o teste do achado e a refutação, e as keywords "auditar seguranca" e
+  "security audit" passam para a skill nova.
 - **`skills/audit/escada-de-decisao.md`** — a escada do Ponytail (MIT) vira skill técnica própria
   (#413; spec de julho revista em `docs/superpowers/specs/2026-07-24-ponytail-ladder-audit-design.md`).
   O conteúdo:
