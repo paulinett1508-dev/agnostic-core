@@ -300,6 +300,7 @@ WORKFLOW (3)
   skills/workflow/fecharsessao.md   Encerramento robusto de sessao: git audit+push, fechar issues, handoff automatico, auditoria periodica de overengineering (3+ dias), memórias, zero limbo
   skills/workflow/abrirsessao.md    Retomada robusta de sessao com orcamento de contexto: hora real, git, fila prioritaria, backlog, handoff, briefing
   skills/workflow/redesenhar-tela.md  /redesenhar-tela: redesenho de tela existente em etapas, com pausas obrigatorias de aprovacao (direcao, previas, aceite, publicacao)
+  skills/workflow/sabatina.md       Sabatina de plano: arvore de decisoes, rodadas pela fronteira com resposta recomendada, fatos buscados por quem pergunta (destilada do grilling/Pocock)
 
 ---
 

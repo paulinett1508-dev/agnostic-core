@@ -40,6 +40,10 @@ O MAPA
 | `skills/behavioral/planning-mode-enforcement` | `superpowers:brainstorming` (o gate)  |
 | `commands/workflows/brainstorm.md`     | `superpowers:brainstorming`                |
 
+A `skills/workflow/sabatina` tambem fica fora do mapa: `superpowers:brainstorming` cria o
+desenho a partir de uma ideia, e a sabatina testa um plano que ja existe. Ideia crua vai
+para o brainstorming; plano pronto que precisa resistir a perguntas vai para a sabatina.
+
 A `skills/audit/escada-de-decisao` nao entra no mapa: nenhuma skill do plugin decide
 quanto codigo escrever, entao ela continua ativa mesmo com `!audit/pre-implementation`.
 Foi por isso que a escada saiu da `pre-implementation` para skill propria.
