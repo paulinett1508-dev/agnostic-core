@@ -9,6 +9,18 @@ versionamento [SemVer](https://semver.org/lang/pt-BR/).
 
 ### Adicionado
 
+- **`skills/workflow/sabatina.md`** — entrevista implacável sobre um plano ou decisão (#413,
+  primeira seleção do `mattpocock/skills`, MIT: skill `grilling`). O método:
+  - o plano vira árvore de decisões;
+  - as rodadas perguntam a fronteira inteira, numerada, com a resposta recomendada redigida para
+    que "sim" a aceite;
+  - fato é trabalho de quem pergunta, decisão é da pessoa;
+  - a fronteira é recalculada a cada resposta;
+  - termina com a árvore vazia e a confirmação de entendimento comum, antes de qualquer ação;
+  - registro opcional de decisões duráveis em ADR.
+
+  A precedência diante de `superpowers:brainstorming` fica escrita na skill e em
+  `docs/precedencia-de-skills.md`.
 - **`skills/security/repo-security-audit.md`** — auditoria de segurança do repositório inteiro,
   antes de lançamento (#413). Destilada do `cloudflare/security-audit-skill` (MIT), sem o harness:
   nada de agentes, scripts, schema JSON ou CI. O conteúdo:
