@@ -5,7 +5,7 @@ Skills tecnicas exigem anuncio + confirmacao antes de executar (protocolo em [ke
 ---
 
 [security-review]
-- keywords: auditar seguranca, security audit, revisar seguranca, checar vulnerabilidades, tem vulnerabilidade, codigo seguro, verificar seguranca, security check, checagem de seguranca, possiveis brechas, checar autenticacao, revisar permissoes
+- keywords: revisar seguranca do diff, security review, revisar seguranca, checar vulnerabilidades, tem vulnerabilidade, codigo seguro, verificar seguranca, security check, checagem de seguranca, possiveis brechas, checar autenticacao, revisar permissoes
 - path: skills/security/security-review.md
 - tipo: tecnica
 - descricao: Revisao de seguranca diff-aware com filtragem de falsos positivos
@@ -33,3 +33,9 @@ Skills tecnicas exigem anuncio + confirmacao antes de executar (protocolo em [ke
 - path: skills/security/politica-de-seguranca.md
 - tipo: tecnica
 - descricao: Politica de seguranca: diretrizes, governanca e principios para projetos seguros
+
+[repo-security-audit]
+- keywords: auditar seguranca, security audit, auditoria de seguranca, auditoria do repositorio, antes de lancar, pre-lancamento, threat model, modelo de ameaca, validacao adversarial, refutar achado, falso positivo de seguranca, ledger de cobertura
+- path: skills/security/repo-security-audit.md
+- tipo: tecnica
+- descricao: Auditoria do repositorio inteiro em 6 fases: reconhecimento, caca por unidade, validacao adversarial, registro, reverificacao e relatorio; teste do achado

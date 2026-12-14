@@ -36,6 +36,7 @@ Seguranca
   skills/security/owasp-checklist.md        OWASP Top 10 com checklist por categoria e exemplos de correcao
   skills/security/penetration-testing.md    Teste de penetracao: PTES, OWASP ofensivo, priorizacao de vulnerabilidades
   skills/security/security-review.md        Revisao de seguranca diff-aware com filtragem de falsos positivos
+  skills/security/repo-security-audit.md    Auditoria do repositorio inteiro pre-lancamento: 6 fases, teste do achado, validacao adversarial (destilada da Cloudflare)
   skills/security/politica-de-seguranca.md Principios para projetos seguros: diretrizes, politicas, governanca
 
 Frontend

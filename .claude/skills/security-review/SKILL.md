@@ -110,6 +110,16 @@ Adaptado de claude-code-security-review (MIT). Fonte: https://github.com/anthrop
 
 ## Filtragem de Falsos Positivos
 
+### Teste do achado — antes de qualquer exclusão
+
+Todo candidato precisa nomear: o ator de menor confiança, a entrada que ele
+controla, o controle que deveria barrá-la, a fronteira cruzada, o principal ou
+recurso afetado (diferente do próprio ator) e o resultado concreto. Faltou um, não
+é finding. Depois, tentar refutá-lo: reabrir o trace no código, da entrada ao sink,
+procurando o controle que o derruba. Fato decisivo fora do código (deploy, proxy,
+provedor) não confirma nem refuta: fica de fora do relatório, ou vira pergunta ao
+dono. Origem e versão completa: `repo-security-audit.md`.
+
 ### Exclusões Obrigatórias — NÃO reportar
 
 1. Denial of Service (DoS) ou exaustão de recursos
@@ -186,12 +196,14 @@ Aplique a skill descrita em skills/security/security-review.md
 Analise o diff do branch atual e gere o Security Review Report.
 ```
 
-Para revisão de segurança geral (não focada em diff), consulte `agents/reviewers/security-reviewer.md`.
+Para auditoria do repositório inteiro antes de lançamento, use `skills/security/repo-security-audit.md`.
+Para revisão de segurança geral por agent, consulte `agents/reviewers/security-reviewer.md`.
 
 ---
 
 ## Skills Relacionadas
 
+- `skills/security/repo-security-audit.md` — Auditoria do repositório inteiro, com validação adversarial
 - `skills/security/owasp-checklist.md` — OWASP Top 10 (checklist defensivo)
 - `skills/security/api-hardening.md` — Hardening de endpoints
 - `skills/security/penetration-testing.md` — Perspectiva ofensiva (pentest)
