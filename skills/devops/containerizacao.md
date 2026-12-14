@@ -59,6 +59,7 @@ DOCKER COMPOSE
 
 - [ ] Servicos com nomes claros e descritivos
 - [ ] Healthcheck definido para cada servico
+- [ ] Healthcheck bate no endereco em que o servidor de fato escuta, nao em `localhost`/`127.0.0.1` por reflexo. Servidor que faz bind no hostname do container recusa conexao no loopback (ECONNREFUSED) e o container fica eternamente unhealthy com a app no ar. Exemplo: Next.js `output: 'standalone'` escuta em `HOSTNAME`, que no container e o ID dele; em imagem slim sem curl, o healthcheck usa o proprio runtime e o hostname do container: `node -e "fetch('http://'+require('os').hostname()+':3000/api/health').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"` (#415)
 - [ ] Volumes nomeados para dados persistentes (banco, uploads)
 - [ ] Rede explicita para comunicacao entre servicos
 - [ ] Variaveis de ambiente via .env ou env_file (nunca hardcoded)
