@@ -198,6 +198,17 @@ versionamento [SemVer](https://semver.org/lang/pt-BR/).
 
 ### Alterado
 
+- **`skills/audit/systematic-debugging.md`** — delta da skill `diagnosing-bugs` de Matt Pocock
+  (MIT) (#413), dentro das 4 fases que a skill já tem:
+  - **Fase 1:** laço de feedback que fica vermelho no sintoma exato, montado antes de qualquer
+    teoria, com o critério de pronto, o tratamento de bug intermitente, a redação de segredos e o
+    "sem laço, não há hipótese".
+  - **Fase 2:** minimizar um elemento por vez.
+  - **Fase 3:** 3 a 5 hipóteses falseáveis e ranqueadas; instrumentação com uma variável por vez
+    e log de debug com tag.
+  - **Fase 4:** teste de regressão só na costura certa, e a limpeza.
+  - Um anti-padrão novo.
+
 - **`skills/testing/tdd-workflow.md`** — delta da skill `tdd` de Matt Pocock (MIT) (#413):
   - **costuras combinadas antes do primeiro teste**, cada uma com o que pega e o que deixa passar;
   - **anti-padrões:** preso à implementação, tautológico, mock que deriva da dependência real,
