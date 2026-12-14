@@ -99,3 +99,9 @@ Skills tecnicas exigem anuncio + confirmacao antes de executar (protocolo em [ke
 - path: skills/frontend/css-cache-busting.md
 - tipo: tecnica
 - descricao: Padrao ?v=X para CSS sem bundler: quando incrementar e diagnostico de cache
+
+[modern-web-guidance]
+- keywords: modern web guidance, baseline, baseline widely available, api nativa, recurso nativo do navegador, legacy scan, modernizar frontend, popover, dialog nativo, view transitions, container queries, :has, substituir biblioteca de ui, polyfill
+- path: skills/frontend/modern-web-guidance.md
+- tipo: tecnica
+- descricao: Recurso nativo dentro do alvo Baseline antes de biblioteca ou padrao legado; legacy scan: varrer, verificar, planejar, trocar com fallback

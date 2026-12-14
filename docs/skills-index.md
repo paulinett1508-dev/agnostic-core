@@ -55,6 +55,7 @@ Frontend
   skills/frontend/contraste-superficie-translucida.md  Contraste WCAG sobre painel translucido/overlay em imagem: por elemento, pior pixel, metodo junto do valor
   skills/frontend/eruda-mobile-debug.md      Debug mobile em projetos Vite via Eruda: console, network e DOM no dispositivo
   skills/frontend/css-cache-busting.md       Padrao ?v=X para CSS servido diretamente sem bundler: quando incrementar, diagnostico
+  skills/frontend/modern-web-guidance.md     Nativo dentro do alvo Baseline antes de biblioteca/legado; legacy scan em 6 passos (destilado do MWG/Google)
 
 UX/UI
   skills/ux-ui/principios-de-interface.md   Hierarquia visual, tipografia, cores, responsividade, estados de interface

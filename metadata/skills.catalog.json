@@ -1,7 +1,7 @@
 {
   "_comment": "Gerado por scripts/build-skill-catalog.js a partir de docs/keywords/*.md, docs/precedencia-de-skills.md e das seções 'Skills Relacionadas' de cada skill. Não editar à mão — rode o script de novo após mudar skills/ ou docs/keywords/.",
-  "generated_at": "2026-12-12T15:28:34.573Z",
-  "count": 132,
+  "generated_at": "2026-12-14T10:46:30.993Z",
+  "count": 133,
   "skills": [
     {
       "path": "skills/ai/agnostic-router.md",
@@ -2212,6 +2212,37 @@
       "related": [],
       "superpowers_equivalent": null,
       "agnostic_skills_pattern": "frontend/menos-e-mais"
+    },
+    {
+      "path": "skills/frontend/modern-web-guidance.md",
+      "category": "frontend",
+      "name": "modern-web-guidance",
+      "tipo": "tecnica",
+      "tags": [
+        "modern web guidance",
+        "baseline",
+        "baseline widely available",
+        "api nativa",
+        "recurso nativo do navegador",
+        "legacy scan",
+        "modernizar frontend",
+        "popover",
+        "dialog nativo",
+        "view transitions",
+        "container queries",
+        ":has",
+        "substituir biblioteca de ui",
+        "polyfill"
+      ],
+      "summary": "Recurso nativo dentro do alvo Baseline antes de biblioteca ou padrao legado; legacy scan: varrer, verificar, planejar, trocar com fallback",
+      "related": [
+        "skills/frontend/html-css-audit.md",
+        "skills/frontend/accessibility.md",
+        "skills/performance/performance-audit.md",
+        "skills/frontend/css-governance.md"
+      ],
+      "superpowers_equivalent": null,
+      "agnostic_skills_pattern": "frontend/modern-web-guidance"
     },
     {
       "path": "skills/frontend/pwa-offline-patterns.md",

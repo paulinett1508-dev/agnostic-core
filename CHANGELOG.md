@@ -9,6 +9,14 @@ versionamento [SemVer](https://semver.org/lang/pt-BR/).
 
 ### Adicionado
 
+- **`skills/frontend/modern-web-guidance.md`** — Modern Web Guidance (Google Chrome, com Mozilla e
+  Microsoft) destilado no formato da casa (#412): Baseline como critério de adoção (Widely
+  available por padrão, alvo declarado no arquivo de instruções do agente), API de plataforma antes
+  de reimplementação, fallback leve em vez de polyfill, pares legado → nativo do fluxo oficial de
+  modernização e o método de **legacy scan** em 6 passos (delimitar, varrer, verificar no contexto,
+  planejar antes de editar, trocar com fallback, revarrer e testar), com ou sem a CLI oficial. Os
+  guias e a CLI não são vendorizados: ficam como referência opcional. Entra na seleção
+  `.agnostic-skills` de projetos com frontend gerada por `install.sh`/`install.ps1`.
 - **`skills/mcp/email-agentico-mcp.md`** — padrão para projetos que precisam de e-mail próprio
   com assistente de IA e/ou servidor MCP: a IA só propõe rascunho e o envio é sempre aprovado por
   pessoa (aprovação vinculada a hash do payload, expiração, uso único, deduplicação), nove
