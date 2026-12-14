@@ -198,6 +198,14 @@ versionamento [SemVer](https://semver.org/lang/pt-BR/).
 
 ### Alterado
 
+- **`skills/workflow/fecharsessao.md`** — passo 8 (handoff) ganha o delta da skill `handoff` de
+  Matt Pocock (MIT) (#413):
+  - **redigir segredos e dados pessoais antes de gravar,** porque o handoff é commitado e, em
+    repositório público, é publicado;
+  - **referenciar spec, issue, PR e commit** por caminho ou URL, em vez de copiar;
+  - **aviso de retrato datado** no topo do modelo;
+  - **seção opcional "Skills sugeridas".**
+
 - **`skills/audit/systematic-debugging.md`** — delta da skill `diagnosing-bugs` de Matt Pocock
   (MIT) (#413), dentro das 4 fases que a skill já tem:
   - **Fase 1:** laço de feedback que fica vermelho no sintoma exato, montado antes de qualquer

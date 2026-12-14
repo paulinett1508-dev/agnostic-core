@@ -152,10 +152,22 @@ gh pr view <N> --json state,mergedAt   # state = MERGED, para o PR do trabalho d
 Se a árvore não estiver limpa, ou não houver PR mesclado do trabalho da sessão, o status é
 `[PARCIAL]` — e o handoff diz o que falta. `[ENTREGUE]` sem essa verificação é proibido.
 
+Regras de escrita do handoff:
+
+- **Redigir antes de gravar.** O handoff é commitado: em repositório público, é publicado.
+  Nada de token, senha, chave, conteúdo de `.env`, e-mail ou dado pessoal; escrever
+  `<REDACTED>` ou apontar onde o segredo vive ("credencial no cofre X"), nunca o valor.
+- **Referenciar, não copiar.** O que já está em spec, plano, ADR, issue, PR, commit ou diff
+  entra por caminho ou URL. O handoff guarda o que não está em nenhum outro lugar.
+- **Retrato datado.** Toda afirmação vale para a hora do handoff. A próxima sessão confere o
+  estado (branch, PR, issue, produção) antes de agir sobre ele — o `/abrirsessao` já parte disso.
+
 ```markdown
 [ENTREGUE | PARCIAL | BLOQUEADA | SEM MUDANÇAS]   ← uma só, primeira linha do arquivo
 
 # Handoff — YYYY-MM-DD HHhMM
+
+> Retrato de YYYY-MM-DD HHhMM: conferir branch, PR e issue antes de agir sobre qualquer item.
 
 ## Estado em voo
 <o que estava sendo feito no momento de encerrar — específico o suficiente para retomar sem contexto>
@@ -185,6 +197,9 @@ duas coisas aconteceu nesta sessão.>
 
 ## Decisões desta sessão
 <decisões arquiteturais ou de negócio tomadas que não estão óbvias no código>
+
+## Skills sugeridas
+<opcional: skills que a próxima sessão deve abrir para a próxima ação — ex.: `skills/audit/systematic-debugging.md` se o trabalho parou num bug>
 ```
 
 > Se `debug_travado ≥ 2` OU `risco_corrente = alto`, a próxima sessão NUNCA deve retomar
