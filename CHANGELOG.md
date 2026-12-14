@@ -157,6 +157,18 @@ versionamento [SemVer](https://semver.org/lang/pt-BR/).
 
 ### Alterado
 
+- **`skills/audit/pre-implementation.md`** — delta do Ponytail (#413). A escada já tinha sido
+  curada em julho, in-place, por decisão registrada em
+  `docs/superpowers/specs/2026-07-24-ponytail-ladder-audit-design.md`. Agora entra só o que a
+  versão atual do upstream tem a mais:
+  - nunca adicionar dependência por poucas linhas;
+  - componente da casa vence widget nativo (com ponte para `modern-web-guidance.md`);
+  - "preguiça na solução, nunca na mudança": chamadores, testes e fixtures; causa corrigida uma
+    vez no código compartilhado; código movido mantém erro e validação; lógica não trivial com
+    teste ou assert;
+  - atalho consciente comentado como `shortcut: <limite>, <quando evoluir>` e levado ao ledger.
+
+  Crédito ao upstream (MIT) nas referências.
 - **`skills/behavioral/advisor-checkpoints.md` + `skills/behavioral/model-routing.md`**
   — as duas skills passam a funcionar em conjunto para gastar menos token sem perder
   poder de resolução. O advisor encaminha a conversa inteira ao revisor, então o custo
