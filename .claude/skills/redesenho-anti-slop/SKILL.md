@@ -138,7 +138,7 @@ Faça um commit por passada aprovada (`redesenho: <passada>`). Assim "refaça s�
 
 ### 7 e 8. Verificar e reportar
 
-Rode o checklist final, renderize de novo e compare com a lista da auditoria: o que ainda estiver nela volta para a passada. Como medir cada coisa (screenshot, claro/escuro, reduced-motion, axe, produção) está em `references/verificacao.md`. O relatório leva: a direção; algumas linhas por passada sobre o que mudou; a lista de afirmações removidas ou a confirmar; prompts de imagem escritos, se houver; e o que **não** foi verificado.
+Rode o checklist final, renderize de novo e compare com a lista da auditoria: o que ainda estiver nela volta para a passada. Como medir cada coisa (screenshot, claro/escuro, reduced-motion, axe, produção) está em `references/verificacao.md`; os limiares de cada gate, com o nível (piso não publica; reflexo se derruba só com motivo escrito; acabamento nunca bloqueia), em `references/gates.md`. O relatório leva: a direção; algumas linhas por passada sobre o que mudou; a lista de afirmações removidas ou a confirmar; prompts de imagem escritos, se houver; e o que **não** foi verificado.
 
 ### 9. Revisão do dono
 

@@ -230,6 +230,8 @@ Antes de aprovar qualquer interface:
 
 Qualquer item desmarcado → o design ainda tem cara de IA.
 
+Para os critérios **medíveis** (limiares em px, larguras, contagens) e o que é piso, reflexo ou acabamento, ver `skills/design/redesenho-anti-slop/references/gates.md`.
+
 ---
 
 ## Substituições Concretas (genérico → específico)
@@ -296,6 +298,7 @@ escolhas específicas ao domínio. Antes de gerar frontend, aplicar
 
 - `skills/frontend/menos-e-mais.md` — reduzir poluição visual
 - `skills/design/visual-baseline.md` — imagem, tipografia e iconografia
+- `skills/design/redesenho-anti-slop/references/gates.md` — gates verificáveis em três níveis (piso, reflexo, acabamento)
 - `skills/design/fontes-de-referencia-de-ui.md` — onde buscar repertório (componente, movimento, curadoria, acabamento)
 - `skills/ux-ui/principios-de-interface.md` — hierarquia, tipografia, cor
 - `skills/frontend/css-governance.md` — governança de CSS

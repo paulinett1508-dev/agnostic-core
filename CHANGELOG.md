@@ -9,6 +9,13 @@ versionamento [SemVer](https://semver.org/lang/pt-BR/).
 
 ### Adicionado
 
+- **`skills/design/redesenho-anti-slop/references/gates.md`** — gates verificáveis destilados do
+  Hallmark (Nutlope, MIT) (#413): só os critérios que `sinais.md` e `verificacao.md` não
+  cobriam, com limiar e correção, em três níveis — piso (não publica), reflexo (derrubável com
+  motivo escrito) e acabamento (nunca bloqueia). Ficam de fora a ferramenta do Hallmark e, por
+  decisão do acervo, a proibição de mono em metadados e de ilustração desenhada. Apontado por
+  `sem-cara-de-ia` e pela fase de verificação da `redesenho-anti-slop`.
+
 - **`skills/workflow/sabatina.md`** — entrevista implacável sobre um plano ou decisão (#413,
   primeira seleção do `mattpocock/skills`, MIT: skill `grilling`). O método:
   - o plano vira árvore de decisões;
