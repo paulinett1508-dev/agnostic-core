@@ -1,7 +1,7 @@
 {
   "_comment": "Gerado por scripts/build-skill-catalog.js a partir de docs/keywords/*.md, docs/precedencia-de-skills.md e das seções 'Skills Relacionadas' de cada skill. Não editar à mão — rode o script de novo após mudar skills/ ou docs/keywords/.",
-  "generated_at": "2026-12-14T10:46:30.993Z",
-  "count": 133,
+  "generated_at": "2026-12-14T13:53:16.974Z",
+  "count": 134,
   "skills": [
     {
       "path": "skills/ai/agnostic-router.md",
@@ -167,6 +167,34 @@
       "agnostic_skills_pattern": "audit/documentation-hygiene"
     },
     {
+      "path": "skills/audit/escada-de-decisao.md",
+      "category": "audit",
+      "name": "escada-de-decisao",
+      "tipo": "tecnica",
+      "tags": [
+        "escada de decisao",
+        "yagni",
+        "solucao mais simples",
+        "menor mudanca",
+        "overengineering",
+        "nao reinventar a roda",
+        "preciso de dependencia",
+        "adicionar biblioteca",
+        "ponytail",
+        "codigo minimo",
+        "lazy senior",
+        "shortcut"
+      ],
+      "summary": "Menor mudanca completa: precisa existir? ja existe? stdlib/nativo? uma linha? so entao o minimo; preguica na solucao, nunca na mudanca",
+      "related": [
+        "skills/audit/pre-implementation.md",
+        "skills/audit/repo-overengineering-audit.md",
+        "skills/frontend/modern-web-guidance.md"
+      ],
+      "superpowers_equivalent": null,
+      "agnostic_skills_pattern": "audit/escada-de-decisao"
+    },
+    {
       "path": "skills/audit/humanizer.md",
       "category": "audit",
       "name": "humanizer",
@@ -291,15 +319,14 @@
         "verificar antes de codar",
         "ja existe isso",
         "duplicacao",
-        "solucao mais simples",
-        "yagni",
         "checar antes",
         "procurar antes de criar",
         "existe algo parecido",
         "verificar duplicidade",
-        "nao reinventar a roda"
+        "modularidade",
+        "impacto da mudanca"
       ],
-      "summary": "Verificacao pre-implementacao: duplicacao de codigo e solucao mais simples",
+      "summary": "Checklist pre-implementacao: duplicacao, modularidade e impacto (a escada de quanto codigo escrever vive em escada-de-decisao)",
       "related": [],
       "superpowers_equivalent": "superpowers:writing-plans",
       "agnostic_skills_pattern": "audit/pre-implementation"

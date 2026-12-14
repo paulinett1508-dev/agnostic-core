@@ -29,10 +29,16 @@ Skills tecnicas exigem anuncio + confirmacao antes de executar (protocolo em [ke
 - descricao: 7 fases de decomposicao segura com plano incremental
 
 [pre-implementation]
-- keywords: antes de implementar, pre-implementation, verificar antes de codar, ja existe isso, duplicacao, solucao mais simples, yagni, checar antes, procurar antes de criar, existe algo parecido, verificar duplicidade, nao reinventar a roda
+- keywords: antes de implementar, pre-implementation, verificar antes de codar, ja existe isso, duplicacao, checar antes, procurar antes de criar, existe algo parecido, verificar duplicidade, modularidade, impacto da mudanca
 - path: skills/audit/pre-implementation.md
 - tipo: tecnica
-- descricao: Verificacao pre-implementacao: duplicacao de codigo e solucao mais simples
+- descricao: Checklist pre-implementacao: duplicacao, modularidade e impacto (a escada de quanto codigo escrever vive em escada-de-decisao)
+
+[escada-de-decisao]
+- keywords: escada de decisao, yagni, solucao mais simples, menor mudanca, overengineering, nao reinventar a roda, preciso de dependencia, adicionar biblioteca, ponytail, codigo minimo, lazy senior, shortcut
+- path: skills/audit/escada-de-decisao.md
+- tipo: tecnica
+- descricao: Menor mudanca completa: precisa existir? ja existe? stdlib/nativo? uma linha? so entao o minimo; preguica na solucao, nunca na mudanca
 
 [repo-overengineering-audit]
 - keywords: auditoria de repo inteiro, auditar overengineering, overengineering do projeto, debito tecnico, debt ledger, ledger de debito, auditoria retrospectiva, varredura do repo, auditoria de todo o codigo

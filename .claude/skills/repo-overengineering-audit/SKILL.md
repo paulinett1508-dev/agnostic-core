@@ -47,7 +47,7 @@ O QUE PROCURAR
      ja resolve
    - [ ] Dependencia usada uma unica vez, para uma unica funcao pequena
 
-Criterio de decisao: reusa a escada de pre-implementation.md (existe? ja
+Criterio de decisao: reusa a escada de escada-de-decisao.md (existe? ja
 no codebase? stdlib/nativo resolve? cabe numa linha? so entao o minimo) —
 esta skill nao reinventa a regua, so aplica retroativamente ao repo inteiro.
 
@@ -84,7 +84,7 @@ CHECKLIST DA AUDITORIA
   da classe/interface)
 - [ ] Buscar duplicacao cross-file (blocos de logica repetidos)
 - [ ] Conferir dependencias instaladas vs. uso real (uma unica chamada?)
-- [ ] Para cada achado: aplicar a escada de pre-implementation.md e decidir
+- [ ] Para cada achado: aplicar a escada de escada-de-decisao.md e decidir
   se e overengineering de fato
 - [ ] Registrar/atualizar docs/debt-ledger.md com os achados
 - [ ] Reavaliar entradas antigas do ledger (manter/resolver/descartar)
@@ -93,6 +93,7 @@ CHECKLIST DA AUDITORIA
 ---
 
 Referencias
-- skills/audit/pre-implementation.md (escada de decisao usada como criterio)
+- skills/audit/escada-de-decisao.md (escada de decisao usada como criterio)
+- skills/audit/pre-implementation.md (limiar de 300 linhas, checklist pos-decisao)
 - skills/audit/code-review.md (auditoria de diff/PR pontual)
 - https://martinfowler.com/bliki/Yagni.html (YAGNI)

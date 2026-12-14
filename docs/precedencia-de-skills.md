@@ -40,6 +40,10 @@ O MAPA
 | `skills/behavioral/planning-mode-enforcement` | `superpowers:brainstorming` (o gate)  |
 | `commands/workflows/brainstorm.md`     | `superpowers:brainstorming`                |
 
+A `skills/audit/escada-de-decisao` nao entra no mapa: nenhuma skill do plugin decide
+quanto codigo escrever, entao ela continua ativa mesmo com `!audit/pre-implementation`.
+Foi por isso que a escada saiu da `pre-implementation` para skill propria.
+
 A sobreposicao e de assunto, nao de texto: as duas versoes de debugging
 descrevem o mesmo ciclo de reproduzir/isolar/entender/corrigir, e as duas de TDD
 descrevem Red-Green-Refactor. Por isso escolher uma nao perde conteudo.

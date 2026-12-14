@@ -17,42 +17,14 @@ Vale consultar ao receber uma tarefa de implementação ou quando a solução pa
 > Copilot, Codex, ou Claude Code sem ele. Regra e exclusões prontas em
 > [docs/precedencia-de-skills.md](../../docs/precedencia-de-skills.md).
 
-## Escada de decisão (pare no primeiro degrau que resolve)
+## Escada de decisão
 
-A escada roda depois de entender o problema (ler o código que a mudança toca,
-traçar o fluxo real) — nunca no lugar disso. Ela decide *quanto código escrever*,
-não substitui modularidade, testes ou análise de impacto (seções 4 e 5 abaixo).
-
-1. Precisa existir? (YAGNI) — não: não escrever.
-2. Já existe no codebase? — buscar (Grep por nome/comportamento) e
-   reusar/estender em vez de duplicar.
-3. Stdlib ou lib já instalada resolve? — consultar documentação oficial
-   antes de implementar; confirmar versão da lib. Nunca adicionar dependência
-   nova para meia dúzia de linhas.
-4. Recurso nativo da linguagem/plataforma resolve? — usar o nativo. A ordem
-   importa: componente da casa (degrau 2) vence widget nativo. No frontend, o
-   critério de quando o nativo entra está em
-   [`modern-web-guidance.md`](../frontend/modern-web-guidance.md).
-5. Cabe em uma linha? — uma linha.
-6. Só então: o mínimo necessário que resolve o problema, proporcional à
-   sua complexidade real.
-
-Nunca pular por economia: validação de trust-boundary, tratamento de erro,
-segurança e acessibilidade. A escada é sobre preguiça na solução, nunca
-sobre negligência.
-
-Preguiça na solução, nunca na mudança:
-
-- A mudança termina em tudo o que ela quebra: chamadores, testes, fixtures,
-  configuração, exports. Diff curto que deixa chamador quebrado não é curto.
-- Correção de bug: buscar todos os chamadores da função antes de editar e
-  corrigir a causa uma vez, no código compartilhado.
-- Código movido ou fundido leva junto o tratamento de erro e a validação.
-- Lógica nova não trivial (ramo, laço, parser, dinheiro, segurança, script
-  novo) sai com um teste pequeno ou um assert. Mudança trivial dispensa.
-- Atalho consciente com limite conhecido vira comentário no código, no formato
-  `shortcut: <o limite>, <quando evoluir>`, e entra no ledger de débito
-  descrito em [`repo-overengineering-audit.md`](repo-overengineering-audit.md).
+Quanto código escrever (precisa existir? já existe? stdlib/nativo? uma linha?
+só então o mínimo) é decidido pela
+[`escada-de-decisao.md`](escada-de-decisao.md), antes deste checklist. Ela fica
+em skill própria para continuar ativa mesmo quando esta é substituída pelo
+`superpowers:writing-plans`. Este arquivo cobre o que a escada não decide e que
+nunca é pulado: modularidade e impacto.
 
 ## Checklist detalhado (aprofunda os primeiros degraus da escada)
 
@@ -111,4 +83,3 @@ Referencias
 - https://martinfowler.com/bliki/Yagni.html (YAGNI - You Ain't Gonna Need It)
 - https://en.wikipedia.org/wiki/Don%27t_repeat_yourself (DRY)
 - https://en.wikipedia.org/wiki/Single-responsibility_principle (SRP)
-- https://github.com/DietrichGebert/ponytail (Ponytail, MIT — origem da escada e das regras de "preguiça na solução")

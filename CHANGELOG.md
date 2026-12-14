@@ -9,6 +9,19 @@ versionamento [SemVer](https://semver.org/lang/pt-BR/).
 
 ### Adicionado
 
+- **`skills/audit/escada-de-decisao.md`** — a escada do Ponytail (MIT) vira skill técnica própria
+  (#413; spec de julho revista em `docs/superpowers/specs/2026-07-24-ponytail-ladder-audit-design.md`).
+  O conteúdo:
+  - escopo antes de escrever;
+  - os 6 degraus, com componente da casa vencendo o nativo;
+  - "preguiça na solução, nunca na mudança";
+  - o que nunca se corta;
+  - níveis lite/full/ultra como texto;
+  - exemplos.
+
+  Sai da `pre-implementation`, que fica com modularidade e impacto. Assim a escada continua ativa
+  quando o `superpowers` substitui a `pre-implementation`. A `repo-overengineering-audit` passa a
+  usá-la como critério, e ela entra na seleção base de `install.sh`/`install.ps1`.
 - **`skills/frontend/modern-web-guidance.md`** — Modern Web Guidance (Google Chrome, com Mozilla e
   Microsoft) destilado no formato da casa (#412): Baseline como critério de adoção (Widely
   available por padrão, alvo declarado no arquivo de instruções do agente), API de plataforma antes
