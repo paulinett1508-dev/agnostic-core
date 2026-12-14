@@ -328,6 +328,7 @@ elif ! $NO_CLAUDE_SKILLS; then
       echo "frontend/css-governance"
       echo "frontend/ux-guidelines"
       echo "frontend/seo-checklist"
+      echo "frontend/modern-web-guidance"
       echo "ux-ui/*"
       echo "design/sem-cara-de-ia"
       $HAS_REACT && echo "frontend/react-performance"

@@ -41,7 +41,7 @@ ativo em silencio, e o da categoria do assunto em pauta quando o assunto surgir.
 | Seguranca | [`docs/keywords/seguranca.md`](keywords/seguranca.md) | 5 | tecnica |
 | Performance | [`docs/keywords/performance.md`](keywords/performance.md) | 3 | tecnica |
 | Testes | [`docs/keywords/testes.md`](keywords/testes.md) | 4 | tecnica |
-| Frontend | [`docs/keywords/frontend.md`](keywords/frontend.md) | 16 | tecnica |
+| Frontend | [`docs/keywords/frontend.md`](keywords/frontend.md) | 17 | tecnica |
 | UX/UI | [`docs/keywords/ux-ui.md`](keywords/ux-ui.md) | 3 | tecnica |
 | Design | [`docs/keywords/design.md`](keywords/design.md) | 10 | tecnica |
 | Backend | [`docs/keywords/backend.md`](keywords/backend.md) | 7 | tecnica |

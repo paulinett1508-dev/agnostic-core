@@ -265,7 +265,7 @@ if (Test-Path '.agnostic-skills') {
     $sel.Add(''); $sel.Add('# --- frontend ---')
     $sel.AddRange([string[]]@(
       'frontend/accessibility', 'frontend/html-css-audit', 'frontend/css-governance',
-      'frontend/ux-guidelines', 'frontend/seo-checklist', 'ux-ui/*', 'design/sem-cara-de-ia'
+      'frontend/ux-guidelines', 'frontend/seo-checklist', 'frontend/modern-web-guidance', 'ux-ui/*', 'design/sem-cara-de-ia'
     ))
     if ($flags.React)    { $sel.AddRange([string[]]@('frontend/react-performance','frontend/react-task-checklists')) }
     if ($flags.Tailwind) { $sel.AddRange([string[]]@('frontend/tailwind-patterns','frontend/dark-mode-tokens')) }
