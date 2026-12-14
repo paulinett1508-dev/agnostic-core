@@ -119,6 +119,37 @@ unslop
     nem rodados. Repositorio com pouco mais de tres semanas de existencia na data da
     leitura; o plugin acompanha a branch main, sem versao fixa.
 
+hallmark
+  URL: https://github.com/Nutlope/hallmark
+  Autor: Nutlope
+  Descricao: Skill de build, redesign e audit de paginas contra os sinais de feito por
+    maquina, com 71 gates em niveis (piso, reflexo, acabamento), linter proprio
+    (sloplint) e catalogo de 50 temas.
+  Licenca: MIT
+  Incorporado ao agnostic-core (#413):
+    - skills/design/redesenho-anti-slop/references/gates.md (so os criterios que o
+      acervo nao cobria, reescritos em portugues, nos tres niveis)
+  Nao incorporado: o linter, o carimbo no CSS, o log de builds, os temas e as revisoes
+    em contexto novo (ferramenta). Por decisao do acervo, os gates que proibem mono em
+    metadados e ilustracao desenhada.
+  Nota: a issue #413 citava 57 gates e um verbo "study"; na leitura de 2026-12-14 sao
+    71 gates e o verbo nao existe.
+
+impeccable
+  URL: https://github.com/pbakaus/impeccable
+  Autor: Paul Bakaus
+  Descricao: Vocabulario de design para o agente: 24 comandos (critique, audit, polish,
+    bolder e afins), arquivos de contexto PRODUCT.md e DESIGN.md, e um detector
+    deterministico de 63 regras de slop (CLI, CI com SARIF e hook no agente).
+  Licenca: Apache-2.0
+  Status: so referencia externa (#413). Nada incorporado.
+  Por que nao: o detector e binario, roda por hook a cada edicao e o fluxo de novo
+    design consulta um catalogo remoto com telemetria (opt-out). Isso fere "nada roda
+    sozinho". Sobrepoe o Hallmark (que o cita como fonte) e as skills de design da casa.
+  Se um projeto quiser o detector: e decisao de ferramenta daquele projeto, fora da
+    curadoria do acervo. O detector conversa com os criterios de
+    skills/design/redesenho-anti-slop/references/gates.md, mas nao os substitui.
+
 ---
 
 ORIGEM DAS SKILLS INICIAIS
