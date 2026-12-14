@@ -1,7 +1,32 @@
 # Ponytail ladder + auditoria retrospectiva — design
 
 Data: 2026-07-24
-Status: aprovado para plano de implementação
+Status: aprovado para plano de implementação — **Componente A revisto em 2026-12-14** (ver abaixo)
+
+## Revisão 2026-12-14 — a escada vira skill técnica própria (#413)
+
+Spec reaberta por decisão do dono ao curar o Ponytail na #413. O que muda:
+
+- **Componente A deixa de ser reescrita in-place.** A escada sai de
+  `skills/audit/pre-implementation.md` para skill técnica própria,
+  `skills/audit/escada-de-decisao.md`. A `pre-implementation` aponta para ela e
+  fica com o checklist pós-decisão (modularidade e impacto).
+  Motivo: com o plugin `superpowers`, `docs/precedencia-de-skills.md` manda
+  excluir `!audit/pre-implementation`, e a escada saía junto, sem equivalente no
+  plugin. Separada, ela continua ativa.
+- **Continua técnica**, acionada por keyword. A decisão de julho contra o modo
+  comportamental/always-on, por custo de contexto, fica mantida.
+- **Níveis lite/full/ultra do upstream entram como texto** (pedidos na conversa
+  ou no arquivo de instruções do projeto), sem hook nem estado de sessão.
+- **Entra o delta do upstream atual:** escopo antes de subir a escada, sem
+  dependência por poucas linhas, componente da casa vence nativo, "preguiça na
+  solução, nunca na mudança", atalho comentado como `shortcut:` e levado ao
+  ledger.
+- `repo-overengineering-audit.md` passa a usar a escada de
+  `escada-de-decisao.md` como critério. Os instaladores incluem
+  `audit/escada-de-decisao` na seleção base, ao lado da `pre-implementation`.
+
+Componentes B, C e D, e o "Fora de escopo", seguem como decididos em julho.
 
 ## Contexto
 

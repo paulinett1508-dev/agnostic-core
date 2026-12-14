@@ -317,6 +317,7 @@ elif ! $NO_CLAUDE_SKILLS; then
     echo "audit/code-review"
     echo "audit/systematic-debugging"
     echo "audit/pre-implementation"
+    echo "audit/escada-de-decisao"
     echo "audit/senior-verification-protocol"
     echo "documentation/technical-docs"
 

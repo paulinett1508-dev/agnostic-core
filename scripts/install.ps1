@@ -257,7 +257,7 @@ if (Test-Path '.agnostic-skills') {
   $sel.Add('# --- nucleo (independe de stack) ---')
   $sel.AddRange([string[]]@(
     'behavioral/*', 'workflow/*', 'git/*',
-    'audit/code-review', 'audit/systematic-debugging', 'audit/pre-implementation',
+    'audit/code-review', 'audit/systematic-debugging', 'audit/pre-implementation', 'audit/escada-de-decisao',
     'audit/senior-verification-protocol', 'documentation/technical-docs'
   ))
 
