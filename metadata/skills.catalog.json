@@ -1,7 +1,7 @@
 {
   "_comment": "Gerado por scripts/build-skill-catalog.js a partir de docs/keywords/*.md, docs/precedencia-de-skills.md e das seções 'Skills Relacionadas' de cada skill. Não editar à mão — rode o script de novo após mudar skills/ ou docs/keywords/.",
-  "generated_at": "2026-12-14T15:00:55.514Z",
-  "count": 136,
+  "generated_at": "2026-12-29T12:16:54.875Z",
+  "count": 137,
   "skills": [
     {
       "path": "skills/ai/agnostic-router.md",
@@ -3151,6 +3151,17 @@
       "related": [],
       "superpowers_equivalent": null,
       "agnostic_skills_pattern": "testing/e2e-testing"
+    },
+    {
+      "path": "skills/testing/gates-em-camadas.md",
+      "category": "testing",
+      "name": "gates-em-camadas",
+      "tipo": "tecnica",
+      "tags": [],
+      "summary": "**Uso:** qualquer repositório com gate local (sem CI hospedado ou com CI caro/limitado) em que a bateria completa é desproporcional à maioria das mudanças. Esta skill guarda **só princípios reutilizáveis**. Caminhos, com",
+      "related": [],
+      "superpowers_equivalent": null,
+      "agnostic_skills_pattern": "testing/gates-em-camadas"
     },
     {
       "path": "skills/testing/integration-testing.md",

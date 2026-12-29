@@ -97,6 +97,7 @@ Testes
   skills/testing/integration-testing.md     Banco isolado, testes de API, contratos, gerenciamento de dados
   skills/testing/tdd-workflow.md            Ciclo Red-Green-Refactor, quando aplicar, comportamentos vs linhas
   skills/testing/e2e-testing.md             Testes E2E: piramide, Page Object Model, Playwright/Cypress, CI
+  skills/testing/gates-em-camadas.md        Prova por classe de risco: merge parcial, deploy completo, hotfix, main vermelha
 
 Performance
   skills/performance/performance-audit.md   N+1 queries, indices, caching, render blocking
