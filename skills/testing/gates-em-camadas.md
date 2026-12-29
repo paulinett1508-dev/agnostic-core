@@ -1,1 +1,77 @@
-IyBHYXRlcyBlbSBDYW1hZGFzIOKAlCB2ZXJpZmljYcOnw6NvIHByb3BvcmNpb25hbCBhbyByaXNjbwoKKipVc286KiogcXVhbHF1ZXIgcmVwb3NpdMOzcmlvIGNvbSBnYXRlIGxvY2FsIChzZW0gQ0kgaG9zcGVkYWRvIG91IGNvbSBDSSBjYXJvL2xpbWl0YWRvKSBlbSBxdWUgYSBiYXRlcmlhIGNvbXBsZXRhIMOpIGRlc3Byb3BvcmNpb25hbCDDoCBtYWlvcmlhIGRhcyBtdWRhbsOnYXMuIEVzdGEgc2tpbGwgZ3VhcmRhICoqc8OzIHByaW5jw61waW9zIHJldXRpbGl6w6F2ZWlzKiouIENhbWluaG9zLCBjb21hbmRvcywgU0xBcywgY290YXMgZSBhIHRhYmVsYSBkZSBjbGFzc2lmaWNhw6fDo28gZGUgY2FkYSByZXBvIHZpdmVtIG5vICoqYW5leG8gbG9jYWwqKiBkbyByZXBvIOKAlCBudW5jYSBhcXVpLgoKKipUZXNlOioqIHR1ZG8tb3UtbmFkYSDDqSBjZXJ0byBwYXJhIG8gZGVwbG95IGUgZXJyYWRvIHBhcmEgbyBtZXJnZS4gQSBjZXJ0ZXphIHRvdGFsIHBlcnRlbmNlIGFvIGNvbW1pdCBxdWUgdmFpIHByYSBwcm9kdcOnw6NvOyBvIG1lcmdlIHBlZGUgcHJvdmEgcHJvcG9yY2lvbmFsIGFvIHF1ZSBvIGRpZmYgdG9jYS4KCiMjIEludmFyaWFudGVzIChuw6NvIG5lZ29jacOhdmVpcyBlbSBuZW5odW0gcmVwbykKCjEuICoqUHJvdmEgYW1hcnJhZGEgYW8gU0hBIGV4YXRvKiogZSBhIHVtIGZvcm1hdG8gw7puaWNvLCBsaWRvIHBvciB1bWEgZmVycmFtZW50YSBleHRlcm5hIHNvbWVudGUtbGVpdHVyYS4gUXVlbSBlc2NyZXZlIGEgcHJvdmEgZSBxdWVtIGzDqiBtdWRhbSAqKm5hIG1lc21hIG11ZGFuw6dhIGNvb3JkZW5hZGEqKiDigJQgZm9ybWF0byBub3ZvIHNlbSBsZWl0b3Igbm92byDDqSBwcm92YSBpbnZpc8OtdmVsLgoyLiAqKkRlcGxveSBzw7MgY29tIG8gZ2F0ZSBjb21wbGV0byB2ZXJkZSBkbyBTSEEgZXhhdG8gcXVlIHNlcsOhIHB1YmxpY2FkbyoqLCBjb20gY2FkYSBzdcOtdGUgcm9kYWRhIGludGVpcmEsIG5hcXVlbGUgU0hBLCBjb20gbyBiYW5jbyBkZSB0ZXN0ZSAqKnJlY3JpYWRvIGRvIHplcm8qKi4KMy4gKipDbGFzc2lmaWNhw6fDo28gcGVsbyBkaWZmLCBudW5jYSBwZWxhIG9waW5pw6NvIGRlIHF1ZW0gaW1wbGVtZW50YS4qKiBPIHF1ZSBuw6NvIHNlIGNsYXNzaWZpY2EgY2FpIG5hIGNsYXNzZSBtYWlzIGFsdGEuCjQuICoqTmVuaHVtYSBjYW1hZGEgYWZyb3V4YSBhIHNpIG1lc21hLioqIE11ZGFuw6dhIG5hIHJlZ3JhIMOpIG11ZGFuw6dhIGRlIHJlZ3JhOiByZWdpc3RyYWRhLCB2ZXJzaW9uYWRhIGUgYXByb3ZhZGEgcGVsbyBkb25vLgo1LiAqKk1lcmdlIG7Do28gcHVibGljYS4qKiBQdWJsaWNhw6fDo28gw6kgYXRvIHNlcGFyYWRvIGUgZGVsaWJlcmFkbyAoc2NyaXB0IGxvY2FsLCBvcmRlbSBleHByZXNzYSkuIFNlIHVtIHJlcG8gdmlvbGFyIGlzdG8gKGRlcGxveSBhdXRvbcOhdGljbyBubyBtZXJnZSksIGVzdGEgc2tpbGwgbsOjbyBzZSBhcGxpY2EgYXTDqSBjb3JyaWdpci4KCiMjIENsYXNzZXMgZGUgcHJvdmEKCi0gKiptZXJnZS1sb2NhbCoqIOKAlCBtdWRhbsOnYSBjb25maW5hZGE6IHRpcG9zIGRvIHJlcG8gaW50ZWlybyArIHRlc3RlcyByZWxhY2lvbmFkb3MgKGdyYWZvIGRlIGltcG9ydHMpICsgdGVzdGVzIGRvIG3Ds2R1bG8gKyBuw7pjbGVvIGNyw610aWNvLgotICoqbWVyZ2UtYW1wbGEqKiDigJQgbXVkYW7Dp2EgcXVlIHRvY2EgY29udHJhdG8gY29tcGFydGlsaGFkbyAocGFjb3RlcyBpbnRlcm5vcywgbG9ja2ZpbGUsIGNvbmZpZ3MsIG1pZ3JhdGlvbnMvc2NoZW1hLCBhdXRlbnRpY2HDp8Ojbywgc2V0dXAgZGUgdGVzdGVzLCBvIHByw7NwcmlvIGdhdGUsIGNvbnRyYXRvIGVudHJlIGNhbWFkYXMsIG91IGNhbWluaG8gbsOjbyBjbGFzc2lmaWNhZG8pOiBzdcOtdGVzIGNvbXBsZXRhcyBkb3MgYXBwcyBhZmV0YWRvcy4KLSAqKmRlcGxveS1jb21wbGV0byoqIOKAlCBvcyBwYXNzb3MgdG9kb3MsIGludGVpcm9zLCBzb2JyZSBvIFNIQSBjb25nZWxhZG8gZG8gbG90ZS4KClJlZ3JhcyBkYXMgY2xhc3NlczoKLSAqKkNvbXBsZXRvIHN1YnN0aXR1aSBwYXJjaWFsIGRvIG1lc21vIFNIQTsgcGFyY2lhbCBudW5jYSBzdWJzdGl0dWkgY29tcGxldG8uKioKLSAqKlByb3ZhIHBhcmNpYWwgbnVuY2EgcG9kZSBhcGFyZWNlciBjb21vIHZlcmRlIHBhcmEgdW0gbGVpdG9yIGFudGlnbyBxdWUgaWdub3JlIGEgY2xhc3NlLioqIElzc28gc2UgZ2FyYW50ZSBjb20gdGVzdGUgYXV0b21hdGl6YWRvIGRvIGZvcm1hdG8sIG7Do28gY29tIGJvYSBpbnRlbsOnw6NvLgotICoqTm8gbWVzbW8gU0hBLCBhIGZhbGhhIGRlIHVtYSBzdcOtdGUgbsOjbyBpbnZhbGlkYSBhIG91dHJhIGrDoSB2ZXJkZSoqIOKAlCBhIHByb3ZhIMOpIHBvciBwYXNzbywgZGVudHJvIGRvIG1lc21vIFNIQS4KLSAqKlJldXNvIHBvciBoYXNoIGRlIGNvbnRlw7pkbyBzw7MgcGFyYSBwYXNzb3MgcHVyb3MgZSBkZXRlcm1pbsOtc3RpY29zKiogKGJ1aWxkIGRlIHBhY290ZXMsIGNoZWNhZ2VtIGRlIHRpcG9zKS4gU3XDrXRlcyBkZSB0ZXN0ZSAqKm7Do28qKiBjb21ww7VlbSBwcm92YSBlbnRyZSBleGVjdcOnw7VlczogbyBoYXNoIG7Do28gY2FwdHVyYSBlc3RhZG8gZG8gYmFuY28sIG9yZGVtIGVudHJlIHRlc3RlcyBuZW0gcmVsw7NnaW8uCi0gKipHZW9ncmFmaWEgZGEgcHJvdmE6KiogdW0gYXJxdWl2byBwb3IgU0hBLCBudW0gKipsYXIgY2Fuw7RuaWNvIHF1ZSBzb2JyZXZpdmUgw6AgcmVtb8Onw6NvIGRlIHdvcmt0cmVlcyoqLCBkZWZpbmlkbyBubyBhbmV4byBsb2NhbC4gUHJvdmEgcXVlIG1vcnJlIGNvbSBvIHdvcmt0cmVlIMOpIHByb3ZhIHF1ZSBzb21lLgoKIyMgTWVyZ2UKCi0gKipTZW0gbG9jay4qKiBNb250YS1zZSBvICoqY29tbWl0IGNhbmRpZGF0byoqIChtYWluIGF0dWFsICsgYnJhbmNoKSwgdGVzdGEtc2UgbyBjYW5kaWRhdG8gZSBwdWJsaWNhLXNlICoqZXNzZSoqIGNvbW1pdCDigJQgbyB2ZXJkZSBkYSBicmFuY2ggc296aW5obyBuw6NvIHByb3ZhIG8gcmVzdWx0YWRvIGRvIG1lcmdlLgotIFNlIGEgbWFpbiBhbmRvdSwgbyBwdXNoIGZhbGhhIGUgbyBjYW5kaWRhdG8gw6kgcmVmZWl0by4gTm8gcmVmYXplcjogKipidWlsZCBlIHRpcG9zIHNlbXByZSoqOyB0ZXN0ZXMgc8OzIHNlIHJlcGV0ZW0gc2UgbyBxdWUgZW50cm91IG5hIG1haW4gdG9jYXIgb3MgbWVzbW9zIG3Ds2R1bG9zIG91IGEgw6FyZWEgYW1wbGEuIE8gcmVzdGFudGUgw6kgY29iZXJ0byBwZWxvIGNvbXBsZXRvIGRvIGxvdGUuCi0gTXVkYW7Dp2Egc8OzIGRlIGRvY3VtZW50YcOnw6NvOiBiYXN0YSBhIGNsYXNzaWZpY2HDp8OjbyBkbyBkaWZmLgoKIyMgRGVwbG95CgotIEVtICoqbG90ZSoqOiBvcyBtZXJnZXMgc2VndWVtIGVudHJhbmRvIGUgdsOjbyBwcm8gcHLDs3hpbW8gbG90ZSwgc2VtIGludmFsaWRhciBvIFNIQSBjb25nZWxhZG8gZG8gbG90ZSBlbSB2ZXJpZmljYcOnw6NvLgotICoqTWlncmF0aW9uIMOpIGVuc2FpYWRhKiogYW50ZXMsIGVtIGPDs3BpYSBkbyBzY2hlbWEgZGUgcHJvZHXDp8OjbyBjb20gZGFkb3MgcmVwcmVzZW50YXRpdm9zLgotIEV4ZWN1w6fDo28gY29tcGxldGEgcGVyacOzZGljYSAqKnNlbSBjYWNoZSoqIChhbyBtZW5vcyBzZW1hbmFsKSBjb250cmEgZmFsc28tdmVyZGUgZGUgY2FjaGUuCgojIyBFbWVyZ8OqbmNpYSAoaG90Zml4KQoKMS4gKipQcmltZWlybyBhdmFsaWFyIHJvbGxiYWNrLioqIEhvdGZpeCDDqSBvIHBsYW5vIEIsIG7Do28gbyBBLgoyLiBTZSByb2xsYmFjayBuw6NvIHJlc29sdmU6IGhvdGZpeCAqKmEgcGFydGlyIGRvIGNvbW1pdCBlbSBwcm9kdcOnw6NvKiosIGNvbSAqKmF1dG9yaXphw6fDo28gbm9tZWFkYSoqIHJlZ2lzdHJhZGEgZSBvICoqZ2F0ZSBjb21wbGV0byByb2RhbmRvIGVtIHBhcmFsZWxvIGRlc2RlIG8gaW7DrWNpbyoqIOKAlCBudW5jYSAiZW0gc2VndWlkYSIuCjMuIE3DrW5pbW8gYW50ZXMgZGUgcHVibGljYXI6IGdhdGUgZGUgbWVyZ2UgKyBzdcOtdGUgY29tcGxldGEgZG8gYXBwIGFmZXRhZG8uCjQuIENvbXBsZXRvIHZlcm1lbGhvIGRlcG9pcyA9ICoqcm9sbGJhY2sgb3UgY29ycmXDp8OjbyBpbWVkaWF0YSoqLgo1LiBFeGlzdGUgKipjb3RhIGRlIGVtZXJnw6puY2lhcyoqIChvIG7Dum1lcm8gdml2ZSBubyBhbmV4byBsb2NhbCkuIEVzdG91cmFkYSBhIGNvdGEsICoqY29uZ2VsYW0tc2UgZmVhdHVyZXMg4oCUIG51bmNhIG8gaG90Zml4KiouCgojIyBNYWluIHZlcm1lbGhhCgotICoqUmV2ZXJ0ZXIgcHJpbWVpcm8uKiogSMOhIHVtIFNMQSBsb2NhbCBkZSByZXZlcnPDo28gKHZhbG9yIG5vIGFuZXhvKS4KLSBKYW5lbGEgY3VydGEgZSBsaW1pdGFkYSBwcmEgYWNoYXIgbyBjdWxwYWRvLCByb2RhbmRvICoqc8OzIG9zIHRlc3RlcyBxdWUgZmFsaGFyYW0qKi4gTsOjbyBhY2hvdTogKipyZXZlcnRlIHRvZG9zIG9zIG1lcmdlcyBkZXNkZSBvIMO6bHRpbW8gdmVyZGUqKi4gQSBpbnZlc3RpZ2HDp8OjbyBjb250aW51YSAqKmZvcmEgZGEgbWFpbioqLgotICoqTWlncmF0aW9uIGrDoSBhcGxpY2FkYSBuw6NvIHNlIHJldmVydGUgw6BzIGNlZ2FzKio6IGF2YWxpYS1zZSBjb3JyZcOnw6NvIHBhcmEgZnJlbnRlLgotIE8gw7psdGltbyBjb21taXQgY29tIGNvbXBsZXRvIHZlcmRlICoqY29udGludWEgcHVibGljw6F2ZWwqKiBlbnF1YW50byBhIG1haW4gc2Ugbm9ybWFsaXphLgoKIyMgTsO6Y2xlbyBjcsOtdGljbwoKLSAqKkRlcml2YWRvIGRvIGPDs2RpZ28qKjogYm9vdCBkYSBhcGxpY2HDp8OjbyArIHJvdGFzIHByaW5jaXBhaXMgKyB0ZXN0ZXMgbWFyY2Fkb3MgcG9yIG3Ds2R1bG8uIExpc3RhIG1hbnRpZGEgw6AgbcOjbyBhcG9kcmVjZSBlIGVzdMOhIHByb2liaWRhIGNvbW8gbWVjYW5pc21vIHByaW5jaXBhbC4KLSAqKk8gZ2F0ZSBmYWxoYSBzZSB1bSBtw7NkdWxvIG7Do28gdGl2ZXIgdGVzdGUgbWFyY2FkbyoqIOKAlCBvIGNvbmp1bnRvIHNlIG1hbnTDqW0gc296aW5oby4KLSBBdXRlbnRpY2HDp8OjbyBlIHBlcm1pc3PDtWVzIHPDo28gKipwaXNvIG9icmlnYXTDs3JpbyoqIGVtIHF1YWxxdWVyIGRlc2VuaG8gbG9jYWwuCgojIyBNaWdyYcOnw6NvIChuZXN0YSBvcmRlbSwgY29tIGZsYWcgZGUgcmV0b3JubyBlbSBjYWRhIHBhc3NvKQoKMC4gKipNZWRpcioqIG8gdGVtcG8gcG9yIHBhc3NvIGEgcGFydGlyIGRhcyBwcm92YXMgcXVlIG8gZ2F0ZSBqw6EgZ3JhdmEuIFByZW1pc3NhIHNlbSBtZWRpw6fDo28gbsOjbyB2aXJhIGRlc2VuaG8uCjEuICoqUGFyYWxlbGl6YXIqKiBhcyBzdcOtdGVzIChzaGFyZHMgY29tICoqdW0gYmFuY28gcG9yIHNoYXJkKiopIGUgY29ycmlnaXIgZGVzcGVyZMOtY2lvcyBjb25oZWNpZG9zIGRlIGNhY2hlL2luY3JlbWVudGFsLgoyLiAqKlJlYXZhbGlhcioqOiBzZSBvIGNvbXBsZXRvIGNhaXIgcHJhIHBlcnRvIGRlIH4yMCBtaW4sIHBhcmFyIGUgcmVwZW5zYXIg4oCUIG8gc2VsZXRvciBwb3IgaW1wYWN0byBwb2RlIHNlciBkZXNuZWNlc3PDoXJpby4KMy4gKipTZWxldG9yIGVtIG1vZG8gc29tYnJhKiogKHN1Z2VyZSBhIGNsYXNzZTsgbyBjb21wbGV0byBhaW5kYSByb2RhOyBjb21wYXJhKSBwb3IgdW0gcGVyw61vZG8gZGVmaW5pZG8gbm8gYW5leG8uCjQuICoqVmlyYXIgYSByZWdyYSoqIGRlIG1lcmdlOyBkZXBvaXMgZm9ybWFsaXphciBvIGxvdGUgZGUgZGVwbG95IGUgbyByZXZlcnRlci1wcmltZWlyby4KCiMjIEFudGktcGFkcsO1ZXMgKG5vbWVhciBxdWFuZG8gYXBhcmVjZXJlbSkKCi0gQ29tcG9yICJjb21wbGV0byIgY29tIHByb3ZhcyBkZSB0ZXN0ZSBkZSBleGVjdcOnw7VlcyBkaWZlcmVudGVzLgotIExvY2sgc2VyaWFsaXphbmRvIG1lcmdlcyAoYSBmaWxhIHZpcmEgbyBub3ZvIGdhdGUpLgotIE7DumNsZW8gY3LDrXRpY28gY3VyYWRvIHBvciBtZW3Ds3JpYS4KLSBWaWEgZGUgZW1lcmfDqm5jaWEgc2VtIGNvdGEsIHNlbSBzaW11bHRhbmVpZGFkZSBkbyBjb21wbGV0byBlIHNlbSBhdXRvcml6YcOnw6NvIG5vbWVhZGEuCi0gQmlzc2VjdGFyIG5hIG1haW4gZW5xdWFudG8gdG9kb3Mgb3MgZGVwbG95cyBlc3BlcmFtLgotIEZvcm1hdG8gZGUgcHJvdmEgbm92byBzZW0gbyBsZWl0b3IgYXR1YWxpemFkbyBuYSBtZXNtYSBtdWRhbsOnYS4KLSBTZWxldG9yIHBvciBpbXBhY3RvIGFkb3RhZG8gYW50ZXMgZGUgbWVkaXIgZSBwYXJhbGVsaXphci4K
+# Gates em Camadas — verificação proporcional ao risco
+
+**Uso:** qualquer repositório com gate local (sem CI hospedado ou com CI caro/limitado) em que a bateria completa é desproporcional à maioria das mudanças. Esta skill guarda **só princípios reutilizáveis**. Caminhos, comandos, SLAs, cotas e a tabela de classificação de cada repo vivem no **anexo local** do repo — nunca aqui.
+
+**Tese:** tudo-ou-nada é certo para o deploy e errado para o merge. A certeza total pertence ao commit que vai pra produção; o merge pede prova proporcional ao que o diff toca.
+
+## Invariantes (não negociáveis em nenhum repo)
+
+1. **Prova amarrada ao SHA exato** e a um formato único, lido por uma ferramenta externa somente-leitura. Quem escreve a prova e quem lê mudam **na mesma mudança coordenada** — formato novo sem leitor novo é prova invisível.
+2. **Deploy só com o gate completo verde do SHA exato que será publicado**, com cada suíte rodada inteira, naquele SHA, com o banco de teste **recriado do zero**.
+3. **Classificação pelo diff, nunca pela opinião de quem implementa.** O que não se classifica cai na classe mais alta.
+4. **Nenhuma camada afrouxa a si mesma.** Mudança na regra é mudança de regra: registrada, versionada e aprovada pelo dono.
+5. **Merge não publica.** Publicação é ato separado e deliberado (script local, ordem expressa). Se um repo violar isto (deploy automático no merge), esta skill não se aplica até corrigir.
+
+## Classes de prova
+
+- **merge-local** — mudança confinada: tipos do repo inteiro + testes relacionados (grafo de imports) + testes do módulo + núcleo crítico.
+- **merge-ampla** — mudança que toca contrato compartilhado (pacotes internos, lockfile, configs, migrations/schema, autenticação, setup de testes, o próprio gate, contrato entre camadas, ou caminho não classificado): suítes completas dos apps afetados.
+- **deploy-completo** — os passos todos, inteiros, sobre o SHA congelado do lote.
+
+Regras das classes:
+- **Completo substitui parcial do mesmo SHA; parcial nunca substitui completo.**
+- **Prova parcial nunca pode aparecer como verde para um leitor antigo que ignore a classe.** Isso se garante com teste automatizado do formato, não com boa intenção.
+- **No mesmo SHA, a falha de uma suíte não invalida a outra já verde** — a prova é por passo, dentro do mesmo SHA.
+- **Reuso por hash de conteúdo só para passos puros e determinísticos** (build de pacotes, checagem de tipos). Suítes de teste **não** compõem prova entre execuções: o hash não captura estado do banco, ordem entre testes nem relógio.
+- **Geografia da prova:** um arquivo por SHA, num **lar canônico que sobrevive à remoção de worktrees**, definido no anexo local. Prova que morre com o worktree é prova que some.
+
+## Merge
+
+- **Sem lock.** Monta-se o **commit candidato** (main atual + branch), testa-se o candidato e publica-se **esse** commit — o verde da branch sozinho não prova o resultado do merge.
+- Se a main andou, o push falha e o candidato é refeito. No refazer: **build e tipos sempre**; testes só se repetem se o que entrou na main tocar os mesmos módulos ou a área ampla. O restante é coberto pelo completo do lote.
+- Mudança só de documentação: basta a classificação do diff.
+
+## Deploy
+
+- Em **lote**: os merges seguem entrando e vão pro próximo lote, sem invalidar o SHA congelado do lote em verificação.
+- **Migration é ensaiada** antes, em cópia do schema de produção com dados representativos.
+- Execução completa periódica **sem cache** (ao menos semanal) contra falso-verde de cache.
+
+## Emergência (hotfix)
+
+1. **Primeiro avaliar rollback.** Hotfix é o plano B, não o A.
+2. Se rollback não resolve: hotfix **a partir do commit em produção**, com **autorização nomeada** registrada e o **gate completo rodando em paralelo desde o início** — nunca "em seguida".
+3. Mínimo antes de publicar: gate de merge + suíte completa do app afetado.
+4. Completo vermelho depois = **rollback ou correção imediata**.
+5. Existe **cota de emergências** (o número vive no anexo local). Estourada a cota, **congelam-se features — nunca o hotfix**.
+
+## Main vermelha
+
+- **Reverter primeiro.** Há um SLA local de reversão (valor no anexo).
+- Janela curta e limitada pra achar o culpado, rodando **só os testes que falharam**. Não achou: **reverte todos os merges desde o último verde**. A investigação continua **fora da main**.
+- **Migration já aplicada não se reverte às cegas**: avalia-se correção para frente.
+- O último commit com completo verde **continua publicável** enquanto a main se normaliza.
+
+## Núcleo crítico
+
+- **Derivado do código**: boot da aplicação + rotas principais + testes marcados por módulo. Lista mantida à mão apodrece e está proibida como mecanismo principal.
+- **O gate falha se um módulo não tiver teste marcado** — o conjunto se mantém sozinho.
+- Autenticação e permissões são **piso obrigatório** em qualquer desenho local.
+
+## Migração (nesta ordem, com flag de retorno em cada passo)
+
+0. **Medir** o tempo por passo a partir das provas que o gate já grava. Premissa sem medição não vira desenho.
+1. **Paralelizar** as suítes (shards com **um banco por shard**) e corrigir desperdícios conhecidos de cache/incremental.
+2. **Reavaliar**: se o completo cair pra perto de ~20 min, parar e repensar — o seletor por impacto pode ser desnecessário.
+3. **Seletor em modo sombra** (sugere a classe; o completo ainda roda; compara) por um período definido no anexo.
+4. **Virar a regra** de merge; depois formalizar o lote de deploy e o reverter-primeiro.
+
+## Anti-padrões (nomear quando aparecerem)
+
+- Compor "completo" com provas de teste de execuções diferentes.
+- Lock serializando merges (a fila vira o novo gate).
+- Núcleo crítico curado por memória.
+- Via de emergência sem cota, sem simultaneidade do completo e sem autorização nomeada.
+- Bissectar na main enquanto todos os deploys esperam.
+- Formato de prova novo sem o leitor atualizado na mesma mudança.
+- Seletor por impacto adotado antes de medir e paralelizar.
